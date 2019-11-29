@@ -43,7 +43,8 @@ To receive info about one of these topics I'm omitting from this wiki, visit one
 - [Homepage (www.newtonsoft.com/json)](https://www.newtonsoft.com/json)
 - [Documentation (www.newtonsoft.com/json/help)](https://www.newtonsoft.com/json/help)
 - [Release Notes (github.com/JamesNK/Newtonsoft.Json/releases)](https://github.com/JamesNK/Newtonsoft.Json/releases)
-- [Stack Overflow (stackoverflow.com/questions/tagged/json.net)](https://stackoverflow.com/questions/tagged/json.net)
+- [Stack Overflow 'Json.NET' tag (stackoverflow.com/questions/tagged/json.net)](https://stackoverflow.com/questions/tagged/json.net)
+- [Stack Overflow 'Unity3D' tag (stackoverflow.com/questions/tagged/unity3d)](https://stackoverflow.com/questions/tagged/unity3d)
 
 ## Alternative solutions
 
