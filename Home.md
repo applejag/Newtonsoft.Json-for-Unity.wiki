@@ -6,7 +6,7 @@
 
 Json.NET is a popular high-performance JSON framework for .NET
 
-This repo is a **fork** of [Newtonsoft.Json][newtonsoft.json.git] containing custom builds
+This repo is a **fork** of [Newtonsoft.Json][jamesnk.newtonsoft.json] containing custom builds
 for regular standalone, but more importantly AOT targets such as all **IL2CPP builds**
 **(WebGL, iOS, Android, Windows, Mac OS X)** and portable .NET **(UWP, WP8)**.
 
@@ -108,4 +108,3 @@ Happy Json parsing!
 [jamesnk.newtonsoft.json]: https://github.com/JamesNK/Newtonsoft.Json#readme
 [system.text.json]: https://devblogs.microsoft.com/dotnet/try-the-new-system-text-json-apis/
 [new-issue]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/issues/new/choose
-[newtonsoft.json.git]: https://github.com/JamesNK/Newtonsoft.Json
