@@ -1,0 +1,78 @@
+# Installing via UPM
+
+Unity Package Manager, or UPM for short, is Unity's new solution for managing packages so they don't need to be included inside the /Assets folder.
+
+Like many other similar systems (such as NPM, NuGet, Maven), you only reference the package name (and optionally from which registry to find it). The benefit of this is that you can safely push your list of package references to your version control system of choice (git, mercury, TFS), without having to push the entire list of binaries. Saving a lot of duplicated binaries and annoying updating procedures in the process.
+
+Have a look at the [Unity Package Manager docs](https://docs.unity3d.com/Packages/com.unity.package-manager-ui@2.1/manual/index.html) for more info.
+
+## Installing the package
+
+> Requires Unity Editor `2018.1` or above, as UPM was first shipped with `2018.1`.
+
+Open `<project>/Packages/manifest.json`, add scope for `jillejr`, then add the package in the list of dependencies.
+
+À la:
+
+```json
+{
+  "scopedRegistries": [
+    {
+      "name": "Packages from jillejr",
+      "url": "https://npm.cloudsmith.io/jillejr/newtonsoft-json-for-unity/",
+      "scopes": ["jillejr"]
+    }
+  ],
+  "dependencies": {
+    "jillejr.newtonsoft.json-for-unity": "12.0.101",
+
+    "com.unity.modules.ai": "1.0.0",
+    "com.unity.modules.animation": "1.0.0",
+    "com.unity.modules.assetbundle": "1.0.0",
+    "com.unity.modules.audio": "1.0.0",
+    "com.unity.modules.cloth": "1.0.0",
+    "com.unity.modules.director": "1.0.0",
+    "com.unity.modules.imageconversion": "1.0.0"
+  }
+}
+```
+
+## Updating the package
+
+### Updating via the UI
+
+Open the Package Manager UI `Window > Package Manager`
+
+![preview of where window button is](https://i.imgur.com/0FvA5W6.png)
+
+Followed by pressing the update button on the `jillejr.newtonsoft.json-for-unity` package
+
+![preview of update button](https://i.imgur.com/H6LhK2n.png)
+
+### Updating manually via the manifest file
+
+> _(This is an alternative for updating. Following the guide above will suffice if your Package Manager is functional)_
+
+Change the version field. You will have to know the new version beforehand.
+
+Example, with this as old:
+
+```json
+{
+  "dependencies": {
+    "jillejr.newtonsoft.json-for-unity": "12.0.101"
+  }
+}
+```
+
+New, updated:
+
+```json
+{
+  "dependencies": {
+    "jillejr.newtonsoft.json-for-unity": "12.0.201"
+  }
+}
+```
+
+_Omitted `scopedRegistries` and Unity packages for readability_
