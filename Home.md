@@ -6,9 +6,10 @@
 
 Json.NET is a popular high-performance JSON framework for .NET
 
-This repo is a **fork** of [Newtonsoft.Json][jamesnk.newtonsoft.json] containing custom builds
-for regular standalone, but more importantly AOT targets such as all **IL2CPP builds**
-**(WebGL, iOS, Android, Windows, Mac OS X)** and portable .NET **(UWP, WP8)**.
+This repo is a **fork** of [Newtonsoft.Json][jamesnk.newtonsoft.json] containing
+custom builds for regular standalone, but more importantly AOT targets such as
+all **IL2CPP builds (WebGL, iOS, Android, Windows, Mac OS X)** and portable .NET
+**(UWP, WP8)**.
 
 Available for installation with
 
@@ -20,13 +21,18 @@ Available for installation with
 
 ## About this wiki
 
-This Wiki is for this repository, Newtonsoft.Json-for-Unity, and will **not** contain pages with how-to's that solely aim at the official [Newtonsoft.Json by JamesNK][jamesnk.newtonsoft.json].
+This Wiki is for this repository, Newtonsoft.Json-for-Unity, and will **not**
+contain pages with how-to lists that solely aim at the official
+[Newtonsoft.Json by JamesNK][jamesnk.newtonsoft.json].
 
 ### What you'll find here
 
-- ✔ Installation guide into your Unity project, via UPM, ~~UniGet, UnityPackage, and the Assets Store.~~ <sub>_Coming soon<sup>tm</sup>_</sub>
-- ✔ How to update the package, via UPM, ~~UniGet, UnityPackage, and the Assets Store.~~ <sub>_Coming soon<sup>tm</sup>_</sub>
-- ✔ Guides how to serialize/deserialize Unity objects _(GameObject, Vector3, Scenes, et.al)_
+- ✔ Installation guide into your Unity project, via UPM, ~~UniGet, UnityPackage,
+  and the Assets Store.~~ <sub>_Coming soon<sup>tm</sup>_</sub>
+- ✔ How to update the package, via UPM, ~~UniGet, UnityPackage, and the Assets
+  Store.~~ <sub>_Coming soon<sup>tm</sup>_</sub>
+- ✔ Guides how to serialize/deserialize Unity objects _(GameObject, Vector3,
+  Scenes, et<i></i>.al)_
 - ✔ Using Newtonsoft.Json in your own class library you've imported into Unity.
 - ✔ Using third party dependencies (DLLs) inside Unity that themselves use Newtonsoft.Json.
 
@@ -37,7 +43,8 @@ This Wiki is for this repository, Newtonsoft.Json-for-Unity, and will **not** co
 - ❌ Game development tutorials
 - ❌ ~~How to make a fortune with Bitcoins ₿~~ 🤪
 
-To receive info about one of these topics I'm omitting from this wiki, visit one of the official Json.NET links below:
+To receive info about one of these topics I'm omitting from this wiki, visit one
+of the official Json.NET links below:
 
 - [Source repository (github.com/JamesNK/Newtonsoft.Json)](https://github.com/JamesNK/Newtonsoft.Json)
 - [Homepage (www.newtonsoft.com/json)](https://www.newtonsoft.com/json)
@@ -48,20 +55,22 @@ To receive info about one of these topics I'm omitting from this wiki, visit one
 
 ## Alternative solutions
 
-Using `2017.*` or below? Here are some alternative projects that may suffice for your Unity project:
+Using `2017.*` or below? Here are some alternative projects that may suffice for
+your Unity project:
 
-- **Unity.Newtonsoft.Json** by Ashley Davis  
-  Delivers up to Newtonsoft.Json 7.0.0  
-  ~~[github.com/codecapers/Unity.Newtonsoft.Json](https://github.com/codecapers/Unity.Newtonsoft.Json)~~ _(discontinued)_  
+- **Unity.Newtonsoft.Json** by Ashley Davis<br/>
+  Delivers up to Newtonsoft.Json 7.0.0<br/>
+  ~~[github.com/codecapers/Unity.Newtonsoft.Json](https://github.com/codecapers/Unity.Newtonsoft.Json)~~
+  _(archived)_<br/>
   [nuget.org/packages/Unity.Newtonsoft.Json](https://www.nuget.org/packages/Unity.Newtonsoft.Json/)
 
-- **JSON .NET for Unity** by ParentElement  
-  Delivers up to Newtonsoft.Json 8.0.3  
-  [parentelement.com/assets/json_net_unity](https://www.parentelement.com/assets/json_net_unity)  
+- **JSON .NET for Unity** by ParentElement<br/>
+  Delivers up to Newtonsoft.Json 8.0.3<br/>
+  [parentelement.com/assets/json_net_unity](https://www.parentelement.com/assets/json_net_unity)<br/>
   [assetstore.unity.com/packages/tools/input-management/json-net-for-unity](https://assetstore.unity.com/packages/tools/input-management/json-net-for-unity-11347)
 
-- **Newtonsoft Json.NET for Unity3D** by SaladLab  
-  Delivers up to Newtonsoft.Json 9.0.1  
+- **Newtonsoft Json.NET for Unity3D** by SaladLab<br/>
+  Delivers up to Newtonsoft.Json 9.0.1<br/>
   [github.com/SaladLab/Json.Net.Unity3D](https://github.com/SaladLab/Json.Net.Unity3D#readme)
 
 ## But why another solution
@@ -80,7 +89,8 @@ Changeset, compared to SaladLabs and ParentElements solutions:
 - Unit testing in Unity Editor
 - Unit testing in IL2CPP built platforms _(ex: StandaloneWindows)_
 
-A rework is in this case easier than jumping into SaladLabs project to update it. Sorry Salad champ.
+A rework is in this case easier than jumping into SaladLabs project to update it.
+Sorry Salad champ.
 
 <sub>_Although, in the future this may also be old stuff too,
 with the upcoming new [System.Text.Json][system.text.json]
@@ -89,9 +99,12 @@ But not for now!_</sub>
 
 ## Alternative, non-Newtonsoft.Json solutions
 
-I (jilleJr) will wear this project with pride, but not enough to ignore the other amazing works done by others.
+I (jilleJr) will wear this project with pride, but not enough to ignore the
+other amazing works done by others.
 
-While my repo will live for some time, for future reference here are some good alternatives _**(that all work in Unity)**_ that I personally recommend if my solution dips below your expectations:
+While my repo will live for some time, for future reference here are some good
+alternatives _**(that all work in Unity)**_ that I personally recommend if my
+solution dips below your expectations:
 
 - `OdinSerializer` [github.com/TeamSirenix/odin-serializer](https://github.com/TeamSirenix/odin-serializer#readme)
 - `UTF8Json` [github.com/neuecc/Utf8Json](https://github.com/neuecc/Utf8Json#readme)
@@ -102,7 +115,9 @@ While my repo will live for some time, for future reference here are some good a
 - `FullSerializer` [github.com/jacobdufault/fullserializer](https://github.com/jacobdufault/fullserializer#readme)
 - `protobuf-net` [github.com/protobuf-net/protobuf-net](https://github.com/protobuf-net/protobuf-net#readme)
 
-Of course I want my project to get better, so please [create a GitHub issue on jilleJr/Newtonsoft.Json-for-Unity][new-issue] when you have some troubles or want a new feature.
+Of course I want my project to get better, so please
+[create a GitHub issue on jilleJr/Newtonsoft.Json-for-Unity][new-issue]
+when you have some troubles or want a new feature.
 
 Happy Json parsing!
 
