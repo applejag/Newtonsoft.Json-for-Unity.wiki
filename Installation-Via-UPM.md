@@ -8,8 +8,7 @@ control system of choice (git, mercury, TFS), without having to push the entire
 list of binaries. Saving a lot of duplicated binaries and annoying updating
 procedures in the process.
 
-Have a look at the [Unity Package Manager docs][upm-docs]
-for more info.
+Have a look at the [Unity Package Manager docs][upm-docs] for more info.
 
 ## Installing the package
 
