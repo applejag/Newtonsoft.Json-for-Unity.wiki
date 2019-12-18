@@ -17,6 +17,7 @@ This is better explained below.
 - [About the versioning](About-the-versioning.md), the page here on this wiki.
 - [Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow),
   excellent git-flow guide made by Atlassian.
+- This page.
 
 ## Work on release branch
 
@@ -27,7 +28,7 @@ This is better explained below.
 You need a release branch to work on and you cannot push to master. Here's how
 to make sure you're doing it right:
 
-<img src="images/branch-graph.png" style="float:right" />
+<img src="images/branch-graph.png" align="right" />
 
 *Version 12.0.101 & 12.0.102 are used purely as examples.*
 
