@@ -58,20 +58,20 @@ of the official Json.NET links below:
 Using `2017.*` or below? Here are some alternative projects that may suffice for
 your Unity project:
 
-- **Unity.Newtonsoft.Json** by Ashley Davis<br/>
-  Delivers up to Newtonsoft.Json 7.0.0<br/>
-  ~~[github.com/codecapers/Unity.Newtonsoft.Json](https://github.com/codecapers/Unity.Newtonsoft.Json)~~
-  _(archived)_<br/>
-  [nuget.org/packages/Unity.Newtonsoft.Json](https://www.nuget.org/packages/Unity.Newtonsoft.Json/)
+- **Newtonsoft Json.NET for Unity3D** by SaladLab<br/>
+  Delivers up to Newtonsoft.Json 9.0.1<br/>
+  [github.com/SaladLab/Json.Net.Unity3D](https://github.com/SaladLab/Json.Net.Unity3D#readme)
 
 - **JSON .NET for Unity** by ParentElement<br/>
   Delivers up to Newtonsoft.Json 8.0.3<br/>
   [parentelement.com/assets/json_net_unity](https://www.parentelement.com/assets/json_net_unity)<br/>
   [assetstore.unity.com/packages/tools/input-management/json-net-for-unity](https://assetstore.unity.com/packages/tools/input-management/json-net-for-unity-11347)
 
-- **Newtonsoft Json.NET for Unity3D** by SaladLab<br/>
-  Delivers up to Newtonsoft.Json 9.0.1<br/>
-  [github.com/SaladLab/Json.Net.Unity3D](https://github.com/SaladLab/Json.Net.Unity3D#readme)
+- **Unity.Newtonsoft.Json** by Ashley Davis<br/>
+  Delivers up to Newtonsoft.Json 7.0.0<br/>
+  ~~[github.com/codecapers/Unity.Newtonsoft.Json](https://github.com/codecapers/Unity.Newtonsoft.Json)~~
+  _(archived)_<br/>
+  [nuget.org/packages/Unity.Newtonsoft.Json](https://www.nuget.org/packages/Unity.Newtonsoft.Json/)
 
 ## But why another solution
 
