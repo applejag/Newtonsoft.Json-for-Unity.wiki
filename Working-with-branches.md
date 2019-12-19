@@ -20,7 +20,7 @@ This is better explained below.
 - [Table of content](#table-of-content)
 - [Recommended reading](#recommended-reading)
 - [All our branch types](#all-our-branch-types)
-- [<abbr title="Long Time Support">LTS</abbr> branches](#abbr-title%22long-time-support%22ltsabbr-branches)
+- [LTS branches](#lts-branches)
   - [Motivation](#motivation)
   - [What it means for contributors](#what-it-means-for-contributors)
 - [Work on release branch](#work-on-release-branch)
@@ -81,7 +81,7 @@ Example: `feature/12.0.101/merge-12.0.1`</sub>
 
 Merge from JamesNK/Newtonsoft.Json that merge back into a release branch.
 
-## <abbr title="Long Time Support">LTS</abbr> branches
+## LTS branches
 
 ### Motivation
 
