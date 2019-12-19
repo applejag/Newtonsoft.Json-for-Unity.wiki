@@ -1,6 +1,8 @@
+## Overview
+
 Here at Newtonsoft.Json-for-Unity, we're following a concept similar to the
 git-flow pattern. However, we handle many LTS (Long Time Support) releases of
-old versions. Major bugfixes may need to be applied on all or some major
+old versions. Major bug fixes may need to be applied on all or some major
 releases. At the same time we have new releases with changes from the origin
 repository [JamesNK/Newtonsoft.Json](https://github.com/JamesNK/Newtonsoft.Json)
 to create brand new packages out of.
@@ -14,10 +16,63 @@ This is better explained below.
 
 ## Recommended reading
 
-- [About the versioning](About-the-versioning.md), the page here on this wiki.
+- [About the versioning](About-the-versioning.md) used here in
+  Newtonsoft.Json-for-Unity, a page here on this wiki.
 - [Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow),
   excellent git-flow guide made by Atlassian.
 - This page.
+
+## All our branche types
+
+| Name           | Usage                                                                                                              | Format                                              | Example                         |
+| -------------- | ------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------- | ------------------------------- |
+| Master branch  | Always most up-to-date **released** version of Newtonsoft.Json-for-Unity.                                          | `master`                                            | -                               |
+| LTS branch     | Most up-to-date **released** version of a LTS (Long Time Support) release of Newtonsoft.Json-for-Unity.            | `lts/{major}`                                       | `lts/12`                        |
+| Release branch | Preparation for a new release of Newtonsoft.Json-for-Unity that merge back into the master branch or a LTS branch. | `release/{version}`                                 | `release/12.0.101`              |
+| Feature branch | Addition or fixes that merge back into a release branch                                                            | `feature/{release}/{kebab-cased-feature-name}`      | `feature/12.0.101/fix-ci-build` |
+| Merge branch   | Merge from JamesNK/Newtonsoft.Json that merge back into a release branch.                                          | `feature/{jillejr-version}/merge-{jamesnk-version}` | `feature/12.0.101/merge-12.0.1` |
+
+## LTS branches
+
+### Motivation
+
+Newtonsoft.Json-for-Unity provides support for not only the latest version of
+Newtonsoft.Json because users and many third-party-libraries depend on lower
+versions of Newtonsoft.Json. For the most part, version 10.x.x and 11.x.x, and
+recently 12.x.x is getting very popular. Soon with the release of 13.x.x there
+will be a big problem with users depending on old versions being left out and
+unable to use the package.
+
+### What it means for contributors
+
+Each bugfix related to the package itself (such as a misconfigured Assembly
+Definition, or addition of a new key in the package.json used by
+<abbr title="Unity Package Manager">UPM</abbr>, et. al) needs to be rewritten
+for each major version of Newtonsoft.Json-for-Unity. Meaning the changes needs
+to ultimately (but indirectly) be applied to the master and LTS branches.
+
+### Deploying changes to multiple branches, tips and tricks
+
+To make life easier, there are some git utilities that comes in handy.
+Here are some of my favorites:
+
+### $ git cherry-pick
+
+<https://git-scm.com/docs/git-cherry-pick>
+
+```sh
+# Applies changes made by the commit d127c96, to current branch,
+# creating a new commit
+$ git cherry-pick d127c96
+
+# Applies changes from a range, since 040154d (exclusive) up until c550918 (inclusive),
+# recording a new commit for each commit in the input range
+$ git cherry-pick 040154d..c550918
+
+# Applies changes from a range, since 040154d (inclusive) up until c550918 (inclusive),
+# recording a new commit for each commit in the input range
+$ git cherry-pick 040154d^..c550918
+```
 
 ## Work on release branch
 
@@ -44,7 +99,7 @@ to make sure you're doing it right:
   non-merged branch, then create no new release branches  
   [use existing **`release/12.0.101`**]
 
-Same rules apply for LTS branches, but use the branch **`lts/12.x.x`**
+Same rules apply for LTS branches, but use the branch **`lts/12`**
 instead of **`master`** when following the rules.
 
 ⚠ Never base a release branch (`release/*`) on another release branch!
@@ -97,4 +152,54 @@ This can be a new feature, a bug fix, or writing some documentation.
 
 ## Merging changes from JamesNKs repo
 
-//todo
+What will be a very common workflow is to merge the changes for a new version of
+the official JamesNK/Newtonsoft.Json package into this package so it can be
+deployed with the identical changes.
+
+### Prerequisites
+
+- New deployment of JamesNK/Newtonsoft.Json, let's say 12.0.3 for arguments sake.
+- A release branch **`release/12.0.301`**
+
+### Procedure
+
+1. Create a pull request, from the tag 12.0.3 on JamesNK's repo, to target the
+  release branch. Example hotlink:  
+  <https://github.com/jilleJr/Newtonsoft.Json-for-Unity/compare/JamesNK:12.0.3...release/12.0.301>
+
+    - Creating a new branch in the process. The feature branch rules apply here.
+
+      Recommended naming format of the merge branch: **`feature/12.0.301/merge-12.0.3`**
+
+2. Include the JamesNK/Newtonsoft.Json changelog in pull request description. Can
+  be found from the release. Example hotlink:  
+  <https://github.com/JamesNK/Newtonsoft.Json/releases/12.0.3>
+
+3. Resolve merge conflicts. This is best done manually.
+
+    - Some files has been change so much, or even removed (such as all /Build/*
+      files), that it is troublesome to distinguish how to resolve the merge.
+
+      It is then recommended to look at the original changes on JamesNKs repository
+      to see what changes were made relative to his own repository. Example hotlink:
+
+      <https://github.com/JamesNK/Newtonsoft.Json/compare/12.0.2...12.0.3>
+
+    - Each merge conflict has to be reviewed manually. It is very important to
+      preserve JamesNKs code base mixed with the changes needed for the Unity
+      deployment.
+
+4. Update the /CHANGELOG.md & release pull request, adding the changelog from
+   the JamesNK/Newtonsoft.Json release. This should be added as an follows:
+
+    ```md
+    <!-- add to the top of CHANGELOG.md -->
+    ## 12.0.301
+
+    - Merged changes from [JamesNK/Newtonsoft.Json version `12.0.3`][json.net-12.0.3]
+
+    <!-- add to the bottom of CHANGELOG.md -->
+    [json.net-12.0.3]: https://github.com/JamesNK/Newtonsoft.Json/releases/12.0.3
+    ```
+
+5. Done!
