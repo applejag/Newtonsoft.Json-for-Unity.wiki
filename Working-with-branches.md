@@ -1,7 +1,7 @@
 ## Overview
 
 Here at Newtonsoft.Json-for-Unity, we're following a concept similar to the
-git-flow pattern. However, we handle many LTS (Long Time Support) releases of
+git-flow pattern. However, we handle many <abbr title="Long Time Support">LTS</abbr> releases of
 old versions. Major bug fixes may need to be applied on all or some major
 releases. At the same time we have new releases with changes from the origin
 repository [JamesNK/Newtonsoft.Json](https://github.com/JamesNK/Newtonsoft.Json)
@@ -20,7 +20,7 @@ This is better explained below.
 - [Table of content](#table-of-content)
 - [Recommended reading](#recommended-reading)
 - [All our branch types](#all-our-branch-types)
-- [LTS branches](#lts-branches)
+- [<abbr title="Long Time Support">LTS</abbr> branches](#abbr-title%22long-time-support%22ltsabbr-branches)
   - [Motivation](#motivation)
   - [What it means for contributors](#what-it-means-for-contributors)
 - [Work on release branch](#work-on-release-branch)
@@ -55,21 +55,24 @@ Always most up-to-date **released** version of Newtonsoft.Json-for-Unity.
 <sub>Format: `lts/{major}`  
 Example: `lts/12`</sub>
 
-Most up-to-date **released** version of a LTS (Long Time Support) release of Newtonsoft.Json-for-Unity.
+Most up-to-date **released** version of a <abbr title="Long Time Support">LTS</abbr>
+ release of Newtonsoft.Json-for-Unity.
 
 ### Release branch <!-- omit in toc -->
 
 <sub>Format: `release/{version}`  
 Example: `release/12.0.101`</sub>
 
-Preparation for a new release of Newtonsoft.Json-for-Unity that merge back into the master branch or a LTS branch.
+Preparation for a new release of Newtonsoft.Json-for-Unity that merge back into
+the master branch or a LTS branch.
 
 ### Feature branch <!-- omit in toc -->
 
 <sub>Format: `feature/{release}/{kebab-cased-feature-name}`  
 Example: `feature/12.0.101/fix-ci-build`</sub>
 
-Addition or fixes that merge back into a release branch. Branch name should contain a short name in [kebab-case](https://en.wikipedia.org/wiki/Kebab_case) identifying the feature.
+Addition or fixes that merge back into a release branch. Branch name should
+contain a short name in [kebab-case](https://en.wikipedia.org/wiki/Kebab_case) identifying the feature.
 
 ### Merge branch <!-- omit in toc -->
 
@@ -78,7 +81,7 @@ Example: `feature/12.0.101/merge-12.0.1`</sub>
 
 Merge from JamesNK/Newtonsoft.Json that merge back into a release branch.
 
-## LTS branches
+## <abbr title="Long Time Support">LTS</abbr> branches
 
 ### Motivation
 
@@ -118,7 +121,7 @@ _Version 12.0.101 & 12.0.102 are used purely as examples._
   non-merged branch, then create no new release branches  
    [use existing **`release/12.0.101`**]
 
-Same rules apply for LTS branches, but use the branch **`lts/12`**
+Same rules apply for <abbr title="Long Time Support">LTS</abbr> branches, but use the branch **`lts/12`**
 instead of **`master`** when following the rules.
 
 ⚠ Never base a release branch (`release/*`) on another release branch!
