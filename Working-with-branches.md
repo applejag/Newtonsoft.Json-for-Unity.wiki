@@ -14,7 +14,10 @@ Major differences between our branch workflow and true git-flow:
 
 This is better explained below.
 
+## Table of content
+
 - [Overview](#overview)
+- [Table of content](#table-of-content)
 - [Recommended reading](#recommended-reading)
 - [All our branch types](#all-our-branch-types)
 - [LTS branches](#lts-branches)
