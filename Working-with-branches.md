@@ -17,20 +17,20 @@ This is better explained below.
 ## Recommended reading
 
 - [About the versioning](About-the-versioning.md) used here in
-  Newtonsoft.Json-for-Unity, a page here on this wiki.
+    Newtonsoft.Json-for-Unity, a page here on this wiki.
 - [Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow),
-  excellent git-flow guide made by Atlassian.
+    excellent git-flow guide made by Atlassian.
 - This page.
 
 ## All our branche types
 
-| Name           | Usage                                                                                                              | Format                                              | Example                         |
-| -------------- | ------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------- | ------------------------------- |
-| Master branch  | Always most up-to-date **released** version of Newtonsoft.Json-for-Unity.                                          | `master`                                            | -                               |
-| LTS branch     | Most up-to-date **released** version of a LTS (Long Time Support) release of Newtonsoft.Json-for-Unity.            | `lts/{major}`                                       | `lts/12`                        |
-| Release branch | Preparation for a new release of Newtonsoft.Json-for-Unity that merge back into the master branch or a LTS branch. | `release/{version}`                                 | `release/12.0.101`              |
-| Feature branch | Addition or fixes that merge back into a release branch                                                            | `feature/{release}/{kebab-cased-feature-name}`      | `feature/12.0.101/fix-ci-build` |
-| Merge branch   | Merge from JamesNK/Newtonsoft.Json that merge back into a release branch.                                          | `feature/{jillejr-version}/merge-{jamesnk-version}` | `feature/12.0.101/merge-12.0.1` |
+| Name | Usage | Format | Example |
+| --- | --- | --- | --- |
+| Master branch | Always most up-to-date **released** version of Newtonsoft.Json-for-Unity. | `master` | - |
+| LTS branch | Most up-to-date **released** version of a LTS (Long Time Support) release of Newtonsoft.Json-for-Unity. | `lts/{major}` | `lts/12` |
+| Release branch | Preparation for a new release of Newtonsoft.Json-for-Unity that merge back into the master branch or a LTS branch. | `release/{version}` | `release/12.0.101` |
+| Feature branch | Addition or fixes that merge back into a release branch. Branch name should contain a short name in [kebab-case](https://en.wikipedia.org/wiki/Kebab_case) identifying the feature. | `feature/{release}/{kebab-cased-feature-name}` | `feature/12.0.101/fix-ci-build` |
+| Merge branch | Merge from JamesNK/Newtonsoft.Json that merge back into a release branch. | `feature/{jillejr-version}/merge-{jamesnk-version}` | `feature/12.0.101/merge-12.0.1` |
 
 ## LTS branches
 
@@ -51,53 +51,26 @@ Definition, or addition of a new key in the package.json used by
 for each major version of Newtonsoft.Json-for-Unity. Meaning the changes needs
 to ultimately (but indirectly) be applied to the master and LTS branches.
 
-### Deploying changes to multiple branches, tips and tricks
-
-To make life easier, there are some git utilities that comes in handy.
-Here are some of my favorites:
-
-### $ git cherry-pick
-
-<https://git-scm.com/docs/git-cherry-pick>
-
-```sh
-# Applies changes made by the commit d127c96, to current branch,
-# creating a new commit
-$ git cherry-pick d127c96
-
-# Applies changes from a range, since 040154d (exclusive) up until c550918 (inclusive),
-# recording a new commit for each commit in the input range
-$ git cherry-pick 040154d..c550918
-
-# Applies changes from a range, since 040154d (inclusive) up until c550918 (inclusive),
-# recording a new commit for each commit in the input range
-$ git cherry-pick 040154d^..c550918
-```
-
 ## Work on release branch
-
-> Release branches follow the format `release/{version}`
->
-> - where {version} is the version of the release this release branch will deploy.
 
 You need a release branch to work on and you cannot push to master. Here's how
 to make sure you're doing it right:
 
 <img src="images/branch-graph.png" align="right" />
 
-*Version 12.0.101 & 12.0.102 are used purely as examples.*
+_Version 12.0.101 & 12.0.102 are used purely as examples._
 
 - If 12.0.101 is already released, i.e. it's already merged: increase the minor
-  version (12.0.101<em>+1</em>, giving 12.0.10**2**) and create a new release
-  branch  
-  [**`release/12.0.102`** based on **`master`**]
+    version (12.0.101<em>+1</em>, giving 12.0.10**2**) and create a new release
+    branch  
+    [**`release/12.0.102`** based on **`master`**]
 
 - If 12.0.101 is a brand new development: create a new release branch  
-  [**`release/12.0.101`** based on **`master`**]
+    [**`release/12.0.101`** based on **`master`**]
 
 - If 12.0.101 is currently under development, i.e. there already exists a
-  non-merged branch, then create no new release branches  
-  [use existing **`release/12.0.101`**]
+    non-merged branch, then create no new release branches  
+    [use existing **`release/12.0.101`**]
 
 Same rules apply for LTS branches, but use the branch **`lts/12`**
 instead of **`master`** when following the rules.
@@ -128,13 +101,7 @@ tests passes.
 It's simple: PRESS THE MERGE BUTTON!
 The build script will handle deployment and tagging and such. Sit back, relax.
 
-## Create a feature Branch
-
-> Feature branches follow the format `feature/{version}/{title}`
->
-> - where {version} is the version of the release this feature branch is based on,
-> - where {title} is a short title in [kebab-case](https://en.wikipedia.org/wiki/Kebab_case)
-  describing the feature.
+## Create a feature branch
 
 Once you have a release branch acquired, create a feature branch based on the
 release branch.
@@ -142,10 +109,27 @@ release branch.
 Feature branches should be short lived and focused on a single problem it solves.
 This can be a new feature, a bug fix, or writing some documentation.
 
+### Use tracking feature issues
+
+Consider making a GitHub issue tracking the feature, with the following
+checklist included in the description:
+
+```md
+## Status
+
+- [ ] Applied to `master`
+- [ ] Applied to `lts/11`
+- [ ] Applied to `lts/10`
+- [ ] Applied to `lts/9`
+- [ ] Applied to `lts/8`
+```
+
+And mark the checkboxes along the development of the feature.
+
 ### When done with feature
 
 - Update the [/CHANGELOG.md](https://github.com/jilleJr/Newtonsoft.Json-for-Unity/blob/master/CHANGELOG.md)
-  file in the repository to include your changes.
+    file in the repository to include your changes.
 - Merge your branch into the release branch. Allowed to be done manually.
 - Delete the feature branch.
 - Add a changelog line in the release PR description.
@@ -164,33 +148,33 @@ deployed with the identical changes.
 ### Procedure
 
 1. Create a pull request, from the tag 12.0.3 on JamesNK's repo, to target the
-  release branch. Example hotlink:  
-  <https://github.com/jilleJr/Newtonsoft.Json-for-Unity/compare/JamesNK:12.0.3...release/12.0.301>
+    release branch. Example hotlink:  
+    <https://github.com/jilleJr/Newtonsoft.Json-for-Unity/compare/JamesNK:12.0.3...release/12.0.301>
 
     - Creating a new branch in the process. The feature branch rules apply here.
 
-      Recommended naming format of the merge branch: **`feature/12.0.301/merge-12.0.3`**
+        Recommended naming format of the merge branch: **`feature/12.0.301/merge-12.0.3`**
 
 2. Include the JamesNK/Newtonsoft.Json changelog in pull request description. Can
-  be found from the release. Example hotlink:  
-  <https://github.com/JamesNK/Newtonsoft.Json/releases/12.0.3>
+    be found from the release. Example hotlink:  
+    <https://github.com/JamesNK/Newtonsoft.Json/releases/12.0.3>
 
 3. Resolve merge conflicts. This is best done manually.
 
-    - Some files has been change so much, or even removed (such as all /Build/*
-      files), that it is troublesome to distinguish how to resolve the merge.
+    - Some files has been change so much, or even removed (such as all /Build/\*
+        files), that it is troublesome to distinguish how to resolve the merge.
 
-      It is then recommended to look at the original changes on JamesNKs repository
-      to see what changes were made relative to his own repository. Example hotlink:
+        It is then recommended to look at the original changes on JamesNKs repository
+        to see what changes were made relative to his own repository. Example hotlink:
 
-      <https://github.com/JamesNK/Newtonsoft.Json/compare/12.0.2...12.0.3>
+        <https://github.com/JamesNK/Newtonsoft.Json/compare/12.0.2...12.0.3>
 
     - Each merge conflict has to be reviewed manually. It is very important to
-      preserve JamesNKs code base mixed with the changes needed for the Unity
-      deployment.
+        preserve JamesNKs code base mixed with the changes needed for the Unity
+        deployment.
 
 4. Update the /CHANGELOG.md & release pull request, adding the changelog from
-   the JamesNK/Newtonsoft.Json release. This should be added as an follows:
+    the JamesNK/Newtonsoft.Json release. This should be added as an follows:
 
     ```md
     <!-- add to the top of CHANGELOG.md -->
@@ -203,3 +187,66 @@ deployed with the identical changes.
     ```
 
 5. Done!
+
+## Deploying changes to multiple branches, tips and tricks
+
+Important knowledge of how to master, considering all these branches
+that all want to be up-to-date.
+
+To make life easier, there are some git utilities that comes in handy.
+Here are some of my favorites. These examples only show a few features
+of each command, but enough to get started with them.
+
+#### $ git cherry-pick
+
+Cherry-picking takes changes from some existing commit(s), and
+applies only their diffs on the working tree, not the entire
+history of said commit(s).
+
+<https://git-scm.com/docs/git-cherry-pick>
+
+```sh
+# Applies changes made by the commit d127c96, to current branch,
+# creating a new commit
+$ git cherry-pick d127c96
+
+# Applies changes from a range, since 040154d (exclusive) up until c550918 (inclusive),
+# recording a new commit for each commit in the input range
+$ git cherry-pick 040154d..c550918
+
+# Applies changes from a range, since 040154d (inclusive) up until c550918 (inclusive),
+# recording a new commit for each commit in the input range
+$ git cherry-pick 040154d^..c550918
+```
+
+#### $ git stash
+
+Stashes are like commits, but don't belong to a branch and can therefore
+be used to get code changes across branches. They are only saved locally
+and cannot be pushed to the repository.
+
+<https://git-scm.com/docs/git-stash>
+
+```sh
+# Moves your unstaged & uncomitted changes to a new stash
+# These two commands are equivalent
+$ git stash
+$ git stash push
+
+# Same as above, but also stashes untracked (new) files
+# These four commands are equivalent
+$ git stash --include-untracked
+$ git stash -u
+$ git stash push --include-untracked
+$ git stash push -u
+
+# Reverse of push. Applies the changes in the most recent stash on
+# the working tree and removes that stash if applied without conflicts
+$ git stash pop
+
+# Same as pop, but does not remove the stash
+$ git stash apply
+
+# Shows a list of stashes
+$ git stash list
+```
