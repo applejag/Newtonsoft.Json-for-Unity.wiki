@@ -27,21 +27,23 @@ contain pages with how-to lists that solely aim at the official
 
 ### What you'll find here
 
-- ✔ Installation guide into your Unity project, via UPM, ~~UniGet, UnityPackage,
-  and the Assets Store.~~ <sub>_Coming soon<sup>tm</sup>_</sub>
-- ✔ How to update the package, via UPM, ~~UniGet, UnityPackage, and the Assets
-  Store.~~ <sub>_Coming soon<sup>tm</sup>_</sub>
-- ✔ Guides how to serialize/deserialize Unity objects _(GameObject, Vector3,
-  Scenes, et<i></i>.al)_
-- ✔ Using Newtonsoft.Json in your own class library you've imported into Unity.
-- ✔ Using third party dependencies (DLLs) inside Unity that themselves use Newtonsoft.Json.
+- ✔ Installation guide into your Unity project, via [UPM](Installation-via-UPM.md#installing-the-package),
+  ~~UniGet, UnityPackage, and the Assets Store.~~ <sub>_Coming soon<sup>tm</sup>_</sub>
+- ✔ How to update the package, via [UPM](Installation-via-UPM.md#updating-the-package),
+  ~~UniGet, UnityPackage, and the Assets Store.~~ <sub>_Coming soon<sup>tm</sup>_</sub>
+- 🕓 ~~Guides how to serialize/deserialize Unity objects _(GameObject, Vector3,
+  Scenes, et<i></i>.al)_~~ ***//todo***
+- 🕓 ~~Using Newtonsoft.Json in your own class library you've imported into Unity.~~
+  ***//todo***
+- 🕓 ~~Using third party dependencies (DLLs) inside Unity that themselves use
+  Newtonsoft.Json.~~ ***//todo***
 
 ### What you won't find here
 
 - ❌ Guides and help about how to serialize/deserialize using Newtonsoft.Json
 - ❌ What's the difference between the names Newtonsoft.Json and Json.NET?
 - ❌ Game development tutorials
-- ❌ ~~How to make a fortune with Bitcoins ₿~~ 🤪
+- ❌ ~~How to make a fortune with Bitcoins (₿) in 5 easy steps~~ 🤪
 
 To receive info about one of these topics I'm omitting from this wiki, visit one
 of the official Json.NET links below:
