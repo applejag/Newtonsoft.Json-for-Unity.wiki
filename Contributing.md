@@ -77,8 +77,8 @@ Read [GitHub Help][pullrequesthelp] for more details about creating pull request
 
 ## Working with branches
 
-Here at Newtonsoft.Json-for-Unity, we're following a modified git-flow pattern.
-You can read more about git-flow at [Atlassians guide][gitflowguide].
+Here at Newtonsoft.Json-for-Unity, we're using some of the concepts from the
+git-flow pattern.
 
 This guide has been moved to it's own section in the wiki: [Working with branches][wiki-workingwithbranches]
 
