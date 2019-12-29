@@ -3,21 +3,15 @@
 - [Home][wiki-Home]
 - [About the versioning][wiki-About-the-versioning]
 
----
-
 ### Getting started
 
 - [Installing via <abbr title="Unity Package Manager">UPM</abbr>][wiki-Installation-via-UPM]
-
----
 
 ### Contributing
 
 - [How to contribute][wiki-How-to-contribute]
 - [Code style][wiki-Code-style]
 - [Working with branches][wiki-Working-with-branches]
-
----
 
 ### In-repo docs
 
