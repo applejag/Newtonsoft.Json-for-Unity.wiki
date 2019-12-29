@@ -1,3 +1,5 @@
+<sup>_Yes, this is the same content as the [CONTRIBUTING.md][github-contributing] file in the repository._</sup>
+
 Any help given on this project is massively appreciated! ❤
 
 Contributing can be done by writing docs and code, or simply by asking a
@@ -99,9 +101,8 @@ requests.
 [github-feature-request]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=Suggestion%3A+
 [github-help-request]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/issues/new?assignees=&labels=&template=not-working-as-expected.md&title=Help%3A+
 [github-tests-docs]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/blob/master/Src/Newtonsoft.Json-for-Unity.Tests/README.md
-[gitflowguide]: https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
+[github-contributing]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/blob/master/CONTRIBUTING.md
 [wiki]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki
-[wiki-workingwithbranches]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Working-with-branches
 [wiki-codestyle]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Code-style
 [documentation]: https://www.newtonsoft.com/json/help
 [stackoverflow]: https://stackoverflow.com/questions/tagged/json.net
