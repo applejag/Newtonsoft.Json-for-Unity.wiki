@@ -10,7 +10,7 @@
 
 ### Reference
 
-- [`AotHelper`][wiki-Reference-AotHelper]
+- [`AotHelper`][wiki-Reference-Newtonsoft.Json.Utilities.AotHelper]
 
 ### Contributing
 
@@ -30,7 +30,7 @@
 [wiki-About-the-versioning]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/About-the-versioning
 [wiki-Installation-via-UPM]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Installation-via-UPM
 [wiki-Fix-AOT-generics]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Fix-AOT-generics
-[wiki-Reference-AotHelper]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Reference-AotHelper
+[wiki-Reference-Newtonsoft.Json.Utilities.AotHelper]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Reference-Newtonsoft.Json.Utilities.AotHelper
 [wiki-How-to-contribute]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/How-to-contribute
 [wiki-Code-style]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Code-style
 [wiki-Working-with-branches]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Working-with-branches
