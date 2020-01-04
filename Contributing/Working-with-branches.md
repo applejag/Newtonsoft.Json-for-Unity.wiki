@@ -105,7 +105,7 @@ to ultimately (but indirectly) be applied to the master and LTS branches.
 You need a release branch to work on and you cannot push to master. Here's how
 to make sure you're doing it right:
 
-<img src="images/branch-graph.png" align="right" />
+<img src="/images/branch-graph.png" alt="example branches graph" align="right" />
 
 _Version 12.0.101 & 12.0.102 are used purely as examples._
 
