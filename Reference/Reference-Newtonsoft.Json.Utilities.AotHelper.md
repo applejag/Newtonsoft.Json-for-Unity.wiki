@@ -52,14 +52,11 @@ All other Ensure- methods base off of this method.
 
 ### Example
 
-Ensures the method `MyMethod` is not stripped.
-
-> **Note:** Was unable to get this to trigger. This example is not valid, but
-> the theory is correct.
-
+Ensures the properties `MinorRevision` and `MajorRevision` are not stripped.
 
 ```cs
-using System.Reflection;
+using System;
+using Newtonsoft.Json;
 using Newtonsoft.Json.Utilities;
 using UnityEngine;
 
@@ -68,36 +65,56 @@ public class EnsureExample : MonoBehaviour
     private void Awake()
     {
         AotHelper.Ensure(() => {
-            new MyOtherClass().MyMethod("");
+            var version = new Version(1, 2, 3, 4);
+            print(version.MinorRevision);
+            print(version.MajorRevision);
         });
     }
 
     private void Start()
     {
-        print("Before");
-        
-        var myOtherClass = new MyOtherClass();
-        var myMethod = typeof(MyOtherClass).GetMethod("MyMethod", BindingFlags.NonPublic | BindingFlags.Instance);
-        myMethod.Invoke(myOtherClass, new [] {"Hey: "});
+        var version = new Version(1, 2, 3, 4);
+        print(version.Major);
+        print(version.Minor);
+        print(version.Patch);
+        print(version.Build);
 
-        print("After");
-    }
-
-    public class MyOtherClass
-    {
-        private void MyMethod(string prefix) {
-            print(prefix + "Foo.");
-        }
+        var result = JsonConvert.SerializeObject(version, Formatting.Indented);
+        print(result);
     }
 }
 ```
 
-Console output:
+Console output **with** above AotHelper.Ensure:
 
 ```none
-Before
-Hey: Foo.
-After
+1
+2
+3
+4
+{
+  "Major": 1,
+  "Minor": 2,
+  "Build": 3,
+  "Revision": 4,
+  "MajorRevision": 0,
+  "MinorRevision": 4
+}
+```
+
+Console output **without** above AotHelper.Ensure:
+
+```none
+1
+2
+3
+4
+{
+  "Major": 1,
+  "Minor": 2,
+  "Build": 3,
+  "Revision": 4
+}
 ```
 
 ## AotHelper.EnsureType
@@ -132,7 +149,6 @@ Usage of EnsureType here fixes error:
 > </code>
 
 ```cs
-using System.Collections.Generic;
 using Newtonsoft.Json;
 using Newtonsoft.Json.Utilities;
 using UnityEngine;
@@ -215,7 +231,7 @@ using System.Collections.Generic;
 using Newtonsoft.Json;
 using Newtonsoft.Json.Utilities;
 using UnityEngine;
- 
+
 public class EnsureListExample : MonoBehaviour
 {
     private void Awake()
