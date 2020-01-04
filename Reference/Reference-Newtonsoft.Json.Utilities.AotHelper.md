@@ -76,8 +76,8 @@ public class EnsureExample : MonoBehaviour
         var version = new Version(1, 2, 3, 4);
         print(version.Major);
         print(version.Minor);
-        print(version.Patch);
         print(version.Build);
+        print(version.Revision);
 
         var result = JsonConvert.SerializeObject(version, Formatting.Indented);
         print(result);
