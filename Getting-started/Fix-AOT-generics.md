@@ -2,9 +2,7 @@
 
 Let's say you get this error:
 
-```
-ExecutionEngineException: Attempting to call method 'Newtonsoft.Json.Utilities.CollectionWrapper`1[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]::.ctor' for which no ahead of time (AOT) code was generated.
-```
+> `ExecutionEngineException: Attempting to call method 'Newtonsoft.Json.Utilities.CollectionWrapper´1[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]::.ctor' for which no ahead of time (AOT) code was generated.`
 
 -or, in other (less verbose) words:
 
