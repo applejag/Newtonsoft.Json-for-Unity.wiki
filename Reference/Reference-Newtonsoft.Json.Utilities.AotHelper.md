@@ -11,6 +11,14 @@
 </tr>
 </table>
 
+<h3>
+
+```cs
+public static class AotHelper
+```
+
+</h3>
+
 ## Description
 
 Utility class to enforce ahead of time (AOT) compilation of types.
