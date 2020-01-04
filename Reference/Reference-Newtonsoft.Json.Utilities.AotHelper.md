@@ -6,8 +6,8 @@
 <td>Newtonsoft.Json.Utilities</td>
 </tr>
 <tr>
-<th>Assembly</th>
-<td>Newtonsoft.dll</td>
+<th>Assemblies</th>
+<td>Newtonsoft.Json.dll</td>
 </tr>
 </table>
 
