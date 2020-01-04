@@ -31,16 +31,12 @@ package in the list of dependencies.
   "dependencies": {
     "jillejr.newtonsoft.json-for-unity": "12.0.101",
 
-    "com.unity.modules.ai": "1.0.0",
-    "com.unity.modules.animation": "1.0.0",
-    "com.unity.modules.assetbundle": "1.0.0",
-    "com.unity.modules.audio": "1.0.0",
-    "com.unity.modules.cloth": "1.0.0",
-    "com.unity.modules.director": "1.0.0",
-    "com.unity.modules.imageconversion": "1.0.0"
+    // ...
   }
 }
 ```
+
+<sub>`// ...` signals the rest of the packages you have in the manifest.json, such as all the `"com.unity.*"` dependencies</sub>
 
 ## Updating the package
 
@@ -61,13 +57,23 @@ package
 > if your Package Manager is functional)_
 
 Change the version field. You will have to know the new version beforehand.
+You can find the version here: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/releases
 
 Example, with this as old:
 
 ```json
 {
+  "scopedRegistries": [
+    {
+      "name": "Packages from jillejr",
+      "url": "https://npm.cloudsmith.io/jillejr/newtonsoft-json-for-unity/",
+      "scopes": ["jillejr"]
+    }
+  ],
   "dependencies": {
-    "jillejr.newtonsoft.json-for-unity": "12.0.101"
+    "jillejr.newtonsoft.json-for-unity": "12.0.101",
+
+    // ...
   }
 }
 ```
@@ -76,12 +82,22 @@ New, updated:
 
 ```json
 {
+  "scopedRegistries": [
+    {
+      "name": "Packages from jillejr",
+      "url": "https://npm.cloudsmith.io/jillejr/newtonsoft-json-for-unity/",
+      "scopes": ["jillejr"]
+    }
+  ],
   "dependencies": {
-    "jillejr.newtonsoft.json-for-unity": "12.0.201"
+    "jillejr.newtonsoft.json-for-unity": "12.0.201",
+                                               ^ change here
+
+    // ...
   }
 }
 ```
 
-_Omitted `scopedRegistries` and Unity packages for readability_
+<sub>`// ...` signals the rest of the packages you have in the manifest.json, such as all the `"com.unity.*"` dependencies</sub>
 
 [upm-docs]: https://docs.unity3d.com/Packages/com.unity.package-manager-ui@2.1/manual/index.html
