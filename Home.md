@@ -29,12 +29,18 @@ contain pages with how-to lists that solely aim at the official
 
 - ✔ Installation guide into your Unity project, via [UPM](Installation-via-UPM.md#installing-the-package),
   ~~UniGet, UnityPackage, and the Assets Store.~~ <sub>_Coming soon<sup>tm</sup>_</sub>
+
 - ✔ How to update the package, via [UPM](Installation-via-UPM.md#updating-the-package),
   ~~UniGet, UnityPackage, and the Assets Store.~~ <sub>_Coming soon<sup>tm</sup>_</sub>
+
+- ✔ [How to fix `no ahead of time (AOT) code was generated` errors][wiki-Fix-AOT-generics]
+
 - 🕓 ~~Guides how to serialize/deserialize Unity objects _(GameObject, Vector3,
   Scenes, et<i></i>.al)_~~ ***//todo***
+
 - 🕓 ~~Using Newtonsoft.Json in your own class library you've imported into Unity.~~
   ***//todo***
+
 - 🕓 ~~Using third party dependencies (DLLs) inside Unity that themselves use
   Newtonsoft.Json.~~ ***//todo***
 
@@ -126,3 +132,4 @@ Happy Json parsing!
 [jamesnk.newtonsoft.json]: https://github.com/JamesNK/Newtonsoft.Json#readme
 [system.text.json]: https://devblogs.microsoft.com/dotnet/try-the-new-system-text-json-apis/
 [new-issue]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/issues/new/choose
+[wiki-Fix-AOT-generics]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Fix-AOT-generics

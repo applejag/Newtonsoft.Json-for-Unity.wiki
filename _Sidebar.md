@@ -6,6 +6,7 @@
 ### Getting started
 
 - [Installing via <abbr title="Unity Package Manager">UPM</abbr>][wiki-Installation-via-UPM]
+- [Fix <abbr title="Ahead Of Time">AOT</abbr> compilation of generics][wiki-Fix-AOT-generics]
 
 ### Contributing
 
@@ -24,6 +25,7 @@
 [wiki-Home]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Home
 [wiki-About-the-versioning]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/About-the-versioning
 [wiki-Installation-via-UPM]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Installation-via-UPM
+[wiki-Fix-AOT-generics]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Fix-AOT-generics
 [wiki-How-to-contribute]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/How-to-contribute
 [wiki-Code-style]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Code-style
 [wiki-Working-with-branches]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Working-with-branches
