@@ -3,7 +3,11 @@
 <table>
 <tr>
 <th>Namespace</th>
-<td><code>Newtonsoft.Json.Utilities</code></td>
+<td>Newtonsoft.Json.Utilities</td>
+</tr>
+<tr>
+<th>Assembly</th>
+<td>Newtonsoft.dll</td>
 </tr>
 </table>
 
