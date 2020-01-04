@@ -7,6 +7,14 @@
 </tr>
 </table>
 
+## Description
+
+Utility class to enforce ahead of time (AOT) compilation of types.
+
+This class does not need to be added to a script that's added to a GameObject.
+It just needs to be compiled. Inheriting from UnityEngine.MonoBehaviour will
+ensure to always be compiled.
+
 ## Methods
 
 - [`AotHelper.Ensure(Action action)`](#aothelperensure)
