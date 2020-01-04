@@ -196,17 +196,20 @@ deployed with the identical changes.
 
 ### Procedure
 
-1. Create a pull request, from the tag 12.0.3 on JamesNK's repo, to target the
-   release branch. Example hotlink:  
-   <https://github.com/jilleJr/Newtonsoft.Json-for-Unity/compare/JamesNK:12.0.3...release/12.0.301>
+1. Create a merge branch from the release branch **`release/12.0.301`**  
+   The feature branch rules apply here.
 
-   - Creating a new branch in the process. The feature branch rules apply here.
+   ```sh
+   $ git checkout release/12.0.301
+   $ git pull
+   $ git checkout -b feature/12.0.301/merge-12.0.3
+   ```
 
-     Recommended naming format of the merge branch: **`feature/12.0.301/merge-12.0.3`**
+2. Pull changes from the tag `12.0.3` of the JamesNK/Newtonsoft.Json repo.
 
-2. Include the JamesNK/Newtonsoft.Json changelog in pull request description. Can
-   be found from the release. Example hotlink:  
-   <https://github.com/JamesNK/Newtonsoft.Json/releases/12.0.3>
+   ```sh
+   $ git pull https://github.com/JamesNK/Newtonsoft.Json.git 12.0.3
+   ```
 
 3. Resolve merge conflicts. This is best done manually.
 
@@ -222,7 +225,15 @@ deployed with the identical changes.
      preserve JamesNKs code base mixed with the changes needed for the Unity
      deployment.
 
-4. Update the /CHANGELOG.md & release pull request, adding the changelog from
+4. Push this feature branch and create a pull request into the release branch.
+   Example hotlink:  
+   <https://github.com/jilleJr/Newtonsoft.Json-for-Unity/compare/release/12.0.301...feature/12.0.301/merge-12.0.3>
+
+5. Include the JamesNK/Newtonsoft.Json changelog in pull request description. Can
+   be found from the release. Example hotlink:  
+   <https://github.com/JamesNK/Newtonsoft.Json/releases/12.0.3>
+
+6. Update the /CHANGELOG.md & release pull request, adding the changelog from
    the JamesNK/Newtonsoft.Json release. This should be added as an follows:
 
    ```md
