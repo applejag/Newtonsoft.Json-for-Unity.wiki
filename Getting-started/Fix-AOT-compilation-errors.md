@@ -46,7 +46,7 @@ entire assembly | ❌ | ✔ | ✔
 members (methods, fields, properties) | ✔[\[1\]][1] | ✔ | ✔
 inaccessible types (ex: `private` or `internal` classes/members) | ❌ | ✔ | ❌
 read-only code (ex: precompiled DLLs, or C# source code from UPM packages) | ✔ | ✔ | ❌
-|
+| |
 **Extra** |
 intellisense support | ✔ | ❌ | ✔
 errors when misconfigured, i.e. known to be correctly configured without doing a full rebuild using IL2CPP | ✔ | ❌ | ✔
