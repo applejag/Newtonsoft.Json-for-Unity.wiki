@@ -2,11 +2,11 @@
 
 - [Home][wiki-Home]
 - [About the versioning][wiki-About-the-versioning]
+- [What even is <abbr title="Ahead Of Time">AOT</abbr>?][wiki-What-even-is-AOT]
 
 ### Getting started
 
 - [Installing via <abbr title="Unity Package Manager">UPM</abbr>][wiki-Installation-via-UPM]
-- [What even is <abbr title="Ahead Of Time">AOT</abbr>?][wiki-What-even-is-AOT]
 - [Fix AOT compilation errors][wiki-Fix-AOT-compilation-errors]  
   <sup>(↑ start here ↑)</sup>
   - [~using `AotHelper`][wiki-Fix-AOT-using-AotHelper]
