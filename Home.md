@@ -33,7 +33,7 @@ contain pages with how-to lists that solely aim at the official
 - ✔ How to update the package, via [UPM](Installation-via-UPM.md#updating-the-package),
   ~~UniGet, UnityPackage, and the Assets Store.~~ <sub>_Coming soon<sup>tm</sup>_</sub>
 
-- ✔ [How to fix `no ahead of time (AOT) code was generated` errors][wiki-Fix-AOT-generics]
+- ✔ [How to fix various no ahead of time (AOT) errors][wiki-Fix-AOT-compilation-errors]
 
 - 🕓 ~~Guides how to serialize/deserialize Unity objects _(GameObject, Vector3,
   Scenes, et<i></i>.al)_~~ ***//todo***
@@ -132,4 +132,4 @@ Happy Json parsing!
 [jamesnk.newtonsoft.json]: https://github.com/JamesNK/Newtonsoft.Json#readme
 [system.text.json]: https://devblogs.microsoft.com/dotnet/try-the-new-system-text-json-apis/
 [new-issue]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/issues/new/choose
-[wiki-Fix-AOT-generics]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Fix-AOT-generics
+[wiki-Fix-AOT-compilation-errors]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Fix-AOT-compilation-errors

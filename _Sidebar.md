@@ -6,7 +6,9 @@
 ### Getting started
 
 - [Installing via <abbr title="Unity Package Manager">UPM</abbr>][wiki-Installation-via-UPM]
-- [Fix <abbr title="Ahead Of Time">AOT</abbr> compilation of generics][wiki-Fix-AOT-generics]
+- [What even is <abbr title="Ahead Of Time">AOT</abbr>?][wiki-What-even-is-AOT]
+- [Fix AOT compilation errors][wiki-Fix-AOT-compilation-errors] <sup>(start here!)</sup>
+  - [~using `AotHelper`][wiki-Fix-AOT-using-AotHelper]
 
 ### Reference
 
@@ -29,7 +31,9 @@
 [wiki-Home]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Home
 [wiki-About-the-versioning]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/About-the-versioning
 [wiki-Installation-via-UPM]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Installation-via-UPM
-[wiki-Fix-AOT-generics]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Fix-AOT-generics
+[wiki-Fix-AOT-compilation-errors]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Fix-AOT-compilation-errors
+[wiki-Fix-AOT-using-AotHelper]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Fix-AOT-using-AotHelper
+[wiki-What-even-is-AOT]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/What-even-is-AOT
 [wiki-Reference-Newtonsoft.Json.Utilities.AotHelper]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Reference-Newtonsoft.Json.Utilities.AotHelper
 [wiki-How-to-contribute]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/How-to-contribute
 [wiki-Code-style]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Code-style

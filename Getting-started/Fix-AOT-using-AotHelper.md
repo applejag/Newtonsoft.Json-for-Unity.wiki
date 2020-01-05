@@ -64,4 +64,24 @@ compiled.</sup>
 See the [Reference AotHelper][wiki-Reference-Newtonsoft.Json.Utilities.AotHelper] wiki page for more information about the
 `AotHelper` and it's methods.
 
+## Compared to the other solutions
+
+-as by "other solutions", we're referring to the solutions proposed in the ["The alternatives" section of the Fix Aot compilation errors][wiki-Fix-AOT-compilation-errors#the-alternatives] wiki page.
+
+The `AotHelper` class _ensures compilation of a type AND ensures a type is not
+stripped_, instead of just _ensuring a type is not stripped_.
+This is especially important when it comes to generic types.
+
+Whereas using `link.xml` you can tell IL2CPP not to strip away `MyClass<double>`,
+but that does not matter if it has not been compiled to begin with.
+Using `AotHelper` then we tell the C# to IL compiler (usually Mono) to ensure
+that `MyClass` of the generic type `double` is in fact also AOT compiled, at the
+same time it's implicitly letting IL2CPP know to not strip it away.
+
+Marvels!
+
+As for comparing to usage of the `Preserve` attribute, it falls short as the
+`Preserve` attribute cannot target specific generic types at all.
+
+[wiki-Fix-AOT-compilation-errors#the-alternatives]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Fix-AOT-compilation-errors#the-alternatives
 [wiki-Reference-Newtonsoft.Json.Utilities.AotHelper]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Reference-Newtonsoft.Json.Utilities.AotHelper
