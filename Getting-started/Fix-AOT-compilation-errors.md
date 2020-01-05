@@ -37,7 +37,7 @@ encourage as best practice to use the `AotHelper` and `link.xml` solutions more
 than the `Preserve` attribute for the reason that you can bundle up the configs
 into a single file, making it easier to get an overview of your configuration.
 
-| Ensure no stripping for ... : | [force compilation using the `AotHelper`][wiki-Fix-AOT-using-AotHelper] | disable bytecode stripping using a `link.xml` file | disable bytecode stripping using the `Preserve` attribute
+| Ensure no stripping for ... : | [force compilation using the `AotHelper`][wiki-Fix-AOT-using-AotHelper] | [disable bytecode stripping using a `link.xml` file][wiki-Fix-AOT-using-link.xml] | disable bytecode stripping using the `Preserve` attribute
 --- | :-: | :-: | :-:
 non-generic class | ✔ | ✔ | ✔
 generic class | ✔ | ✔ | ❌
@@ -56,3 +56,4 @@ does not need to reference UnityEngine.dll | ✔ | ✔ | ❌
 [1]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Reference-Newtonsoft.Json.Utilities.AotHelper#aothelperensure
 [wiki-Fix-AOT-compilation-errors]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Fix-AOT-compilation-errors
 [wiki-Fix-AOT-using-AotHelper]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Fix-AOT-using-AotHelper
+[wiki-Fix-AOT-using-link.xml]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Fix-AOT-using-link.xml

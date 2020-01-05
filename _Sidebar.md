@@ -10,6 +10,7 @@
 - [Fix AOT compilation errors][wiki-Fix-AOT-compilation-errors]  
   <sup>(↑ start here ↑)</sup>
   - [~using `AotHelper`][wiki-Fix-AOT-using-AotHelper]
+  - [~using `link.xml`][wiki-Fix-AOT-using-link.xml]
 
 ### Reference
 
@@ -34,6 +35,7 @@
 [wiki-Installation-via-UPM]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Installation-via-UPM
 [wiki-Fix-AOT-compilation-errors]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Fix-AOT-compilation-errors
 [wiki-Fix-AOT-using-AotHelper]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Fix-AOT-using-AotHelper
+[wiki-Fix-AOT-using-link.xml]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Fix-AOT-using-link.xml
 [wiki-What-even-is-AOT]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/What-even-is-AOT
 [wiki-Reference-Newtonsoft.Json.Utilities.AotHelper]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Reference-Newtonsoft.Json.Utilities.AotHelper
 [wiki-How-to-contribute]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/How-to-contribute
