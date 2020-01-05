@@ -1,15 +1,5 @@
 ## The problem
 
-> _"In computer science, reflection is the ability of a process to examine,
-> introspect, and modify its own structure and behavior."_
->
-> From: https://en.wikipedia.org/wiki/Reflection_(computer_programming)
-
-Newtonsoft.Json contains a lot of clever uses of reflection to figure out
-the schema of the objects it's working with, but also to create new instances
-of those types dynamically (i.e. not knowing at compile time which types to
-instantiate).
-
 Upon compilation the Mono & IL2CPP compilers do their best to figure out which
 types you are going to use, and IL2CPP even discards the rest (called bytecode
 stripping). Here lies the issue; for the compilers cannot see the what code is
