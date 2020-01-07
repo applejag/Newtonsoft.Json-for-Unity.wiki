@@ -49,7 +49,7 @@ read-only code (ex: precompiled DLLs, or C# source code from UPM packages) | ✔
 | |
 **Extra** |
 intellisense support | ✔ | ❌ | ✔
-errors when misconfigured, i.e. known to be correctly configured without doing a full rebuild using IL2CPP | ✔ | ❌ | ✔
+errors when misconfigured, i.e. known to be correctly configured before trying to run with a full rebuild using IL2CPP | ✔ | ❌ | ✔
 configs for multiple types can be placed in a single file | ✔ | ✔ | ❌
 does not need to reference UnityEngine.dll | ✔ | ✔ | ❌
 

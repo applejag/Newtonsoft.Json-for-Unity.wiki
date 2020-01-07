@@ -61,8 +61,10 @@ public class AotTypeEnforcer : MonoBehaviour
 compiled. Inheriting from any UnityEngine.Object will ensure to always be
 compiled.</sup>
 
-See the [Reference AotHelper][wiki-Reference-Newtonsoft.Json.Utilities.AotHelper] wiki page for more information about the
-`AotHelper` and it's methods.
+## Wiki page: [Reference AotHelper][wiki-Reference-Newtonsoft.Json.Utilities.AotHelper]
+
+To get full information about how you can use `AotHelper` and it's methods
+visit the wiki page linked in the header above.
 
 ## Compared to the other solutions
 
