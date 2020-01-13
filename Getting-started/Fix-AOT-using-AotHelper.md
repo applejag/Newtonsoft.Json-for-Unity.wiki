@@ -58,8 +58,8 @@ public class AotTypeEnforcer : MonoBehaviour
 ```
 
 <sup>This script does not need to be added to a GameObject. It just needs to be
-compiled. Inheriting from any UnityEngine.Object will ensure to always be
-compiled.</sup>
+compiled. Inheriting from `UnityEngine.MonoBehaviour` or
+`UnityEngine.ScriptableObject` will ensure to always be compiled.</sup>
 
 ## Wiki page: [Reference AotHelper][wiki-Reference-Newtonsoft.Json.Utilities.AotHelper]
 
