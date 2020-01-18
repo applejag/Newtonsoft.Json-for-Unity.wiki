@@ -1,0 +1,10 @@
+
+root = true
+
+[*]
+insert_final_newline = true
+end_of_line = cr
+
+[*.md]
+indent_size = 2
+indent_style = space
