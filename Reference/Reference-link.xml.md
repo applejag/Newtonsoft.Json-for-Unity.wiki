@@ -34,6 +34,8 @@ This page includes a full reference list of how to use `link.xml` for all the di
 
 # Where to place the `link.xml`
 
+<sup>[&uarr; Back to table of contents.](#table-of-contents)</sup>
+
 ## ✔ Where Unity linker DOES looks for `link.xml` files <!-- omit in toc -->
 
 - Assets/ folder
@@ -70,6 +72,8 @@ This page includes a full reference list of how to use `link.xml` for all the di
 </table>
 
 ## The `<assembly>` element
+
+<sup>[&uarr; Back to table of contents.](#table-of-contents)</sup>
 
 <table>
 <tr>
@@ -167,6 +171,8 @@ windowsruntime
 
 ## The `<type>` element
 
+<sup>[&uarr; Back to table of contents.](#table-of-contents)</sup>
+
 <table>
 <tr>
 <th>Element name</th>
@@ -220,6 +226,8 @@ fullname
 
 
 ## The `<event>` element
+
+<sup>[&uarr; Back to table of contents.](#table-of-contents)</sup>
 
 <table>
 <tr>
@@ -301,6 +309,8 @@ namespace MyNamespace {
 
 ## The `<field>` element
 
+<sup>[&uarr; Back to table of contents.](#table-of-contents)</sup>
+
 <table>
 <tr>
 <th>Element name</th>
@@ -378,6 +388,8 @@ namespace MyNamespace {
 ```
 
 ## The `<property>` element
+
+<sup>[&uarr; Back to table of contents.](#table-of-contents)</sup>
 
 <table>
 <tr>
@@ -462,6 +474,8 @@ namespace MyNamespace {
 ```
 
 ## The `<method>` element
+
+<sup>[&uarr; Back to table of contents.](#table-of-contents)</sup>
 
 <table>
 <tr>
