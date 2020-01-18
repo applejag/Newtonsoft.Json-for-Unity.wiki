@@ -14,7 +14,8 @@
 
 ### Reference
 
-- [`AotHelper`][wiki-Reference-Newtonsoft.Json.Utilities.AotHelper]
+- [`AotHelper` reference][wiki-Reference-Newtonsoft.Json.Utilities.AotHelper]
+- [`link.xml` reference][wiki-Reference-link.xml]
 
 ### Contributing
 
@@ -38,6 +39,7 @@
 [wiki-Fix-AOT-using-link.xml]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Fix-AOT-using-link.xml
 [wiki-What-even-is-AOT]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/What-even-is-AOT
 [wiki-Reference-Newtonsoft.Json.Utilities.AotHelper]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Reference-Newtonsoft.Json.Utilities.AotHelper
+[wiki-Reference-link.xml]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Reference-link.xml
 [wiki-How-to-contribute]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/How-to-contribute
 [wiki-Code-style]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Code-style
 [wiki-Working-with-branches]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Working-with-branches
