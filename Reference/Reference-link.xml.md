@@ -419,6 +419,12 @@ signature
 
   Values: `"all"`, `"get"`, `"set"`  
   Default: `"all"`
+
+  Marks which of the accessors should be skipped by the stripping process.
+
+  - `"set"` — preserve the property setter
+  - `"get"` — preserve the property getter
+  - `"all"` — preserve both the property getter and setter, equivalent to having two `property` elements targeting the same property but one with `accessors` as `"get"` and one with `"set"`.
   
 - ### `<property signature>`
 
