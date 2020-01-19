@@ -13,11 +13,11 @@ all **IL2CPP builds (WebGL, iOS, Android, Windows, Mac OS X)** and portable .NET
 
 Available for installation with
 
-- **Unity Package Manager (UPM)** `recommended`
+- [**Unity Package Manager (UPM)**][wiki-Installation-via-UPM]
+- [**OpenUPM**][wiki-Installation-via-OpenUPM] `new!`
 - ~~UniGet~~ _(coming soon)_
 - ~~Unity Asset packages~~ _(coming soon)_
 - ~~Unity Asset Store~~ _(coming soon)_
-- ~~NuGet package~~ _(coming soon)_
 
 ## About this wiki
 
@@ -133,3 +133,5 @@ Happy Json parsing!
 [system.text.json]: https://devblogs.microsoft.com/dotnet/try-the-new-system-text-json-apis/
 [new-issue]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/issues/new/choose
 [wiki-Fix-AOT-compilation-errors]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Fix-AOT-compilation-errors
+[wiki-Installation-via-UPM]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Installation-via-UPM
+[wiki-Installation-via-OpenUPM]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Installation-via-OpenUPM
