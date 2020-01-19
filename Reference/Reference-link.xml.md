@@ -33,10 +33,11 @@ This page includes a full reference list of how to use `link.xml` for all the di
   - [The `<method>` element](#the-method-element)
 - [Tips and tricks](#tips-and-tricks)
   - [Wildcards](#wildcards)
-  - [Property backing fields](#property-backing-fields)
   - [Nested types](#nested-types)
+  - [Property backing fields](#property-backing-fields)
   - [Anonymous types](#anonymous-types)
   - [Lambda/anonymous functions](#lambdaanonymous-functions)
+  - [Class operator methods](#class-operator-methods)
   - [Class constructors](#class-constructors)
   - [Class finalizers](#class-finalizers)
   - [Out/in/ref parameters](#outinref-parameters)
@@ -630,17 +631,40 @@ Example usages:
 </linker>
 ```
 
-## Property backing fields
-
-<sup>[&uarr; Back to table of contents.](#table-of-contents)</sup>
-
-//todo
-
 ## Nested types
 
 <sup>[&uarr; Back to table of contents.](#table-of-contents)</sup>
 
 //todo
+
+## Property backing fields
+
+<sup>[&uarr; Back to table of contents.](#table-of-contents)</sup>
+
+Specifying a `<property>` element should be enough to target a backing field,
+but if for some reason that is not enough you can in addition target the backing
+field separately.
+
+```cs
+namespace MyAssembly {
+    public class MyClass {
+        public int MyProperty1 { get; set; }
+        public int MyProperty2 { get; set; }
+    }
+}
+```
+
+```xml
+<linker>
+    <assembly fullname="MyAssembly">
+        <type fullname="MyAssembly.MyClass">
+            <!-- the name of a backing field is "<PropertyName>k_BackingField" -->
+            <field name="&lt;MyProperty1&gt;k_BackingField" />
+            <field signature="System.Int32 &lt;MyProperty2&gt;k_BackingField" />
+        </type>
+    </assembly>
+</linker>
+```
 
 ## Anonymous types
 
@@ -649,6 +673,12 @@ Example usages:
 //todo
 
 ## Lambda/anonymous functions
+
+<sup>[&uarr; Back to table of contents.](#table-of-contents)</sup>
+
+//todo
+
+## Class operator methods
 
 <sup>[&uarr; Back to table of contents.](#table-of-contents)</sup>
 
