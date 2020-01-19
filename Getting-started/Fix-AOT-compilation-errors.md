@@ -51,7 +51,7 @@ read-only code (ex: precompiled DLLs, or C# source code from UPM packages) | ✔
 intellisense support | ✔ | ❌ | ✔
 errors when misconfigured, i.e. known to be correctly configured before trying to run with a full rebuild using IL2CPP | ✔ | ❌ | ✔
 configs for multiple types can be placed in a single file | ✔ | ✔ | ❌
-does not need to reference UnityEngine.dll | ✔ | ✔ | ❌
+does not need to reference UnityEngine.dll | ✔ | ✔ | ✔
 
 [1]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Reference-Newtonsoft.Json.Utilities.AotHelper#aothelperensure
 [wiki-Fix-AOT-compilation-errors]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Fix-AOT-compilation-errors
