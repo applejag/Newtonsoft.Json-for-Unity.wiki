@@ -7,7 +7,7 @@
 ### Getting started
 
 - [Installing via <abbr title="Unity Package Manager, included in Unity since 2018.1+">UPM</abbr>][wiki-Installation-via-UPM]
-- [Installing via <abbr title="OpenUPM: A very popular open source Unity package registry for UPM packages">OpenUPM</abbr> ![OpenUPM icon](images/openupm-icon-16.png)][wiki-Installation-via-OpenUPM]
+- [Installing via <abbr title="OpenUPM: A very popular open source Unity package registry for UPM packages">OpenUPM</abbr> ![OpenUPM icon](/images/openupm-icon-16.png)][wiki-Installation-via-OpenUPM]
 
 ### Troubleshooting
 
