@@ -31,6 +31,15 @@ This page includes a full reference list of how to use `link.xml` for all the di
   - [The `<field>` element](#the-field-element)
   - [The `<property>` element](#the-property-element)
   - [The `<method>` element](#the-method-element)
+- [Tips and tricks](#tips-and-tricks)
+  - [Wildcards](#wildcards)
+  - [Property backing fields](#property-backing-fields)
+  - [Nested types](#nested-types)
+  - [Anonymous types](#anonymous-types)
+  - [Lambda/anonymous functions](#lambdaanonymous-functions)
+  - [Class constructors](#class-constructors)
+  - [Class finalizers](#class-finalizers)
+  - [Out/in/ref parameters](#outinref-parameters)
 
 # Where to place the `link.xml`
 
@@ -115,6 +124,8 @@ windowsruntime
   $type = [System.DateTime]
   $type.Assembly.GetName().FullName
   ```
+
+  Supports wildcards (`*`). See the [Wildcards](#wildcards) section for more info.
 
 - ### `<assembly preserve>`
 
@@ -203,6 +214,8 @@ fullname
 - ### `<type fullname>`
 
   Name of target fullname, including namespace.
+
+  Supports wildcards (`*`). See the [Wildcards](#wildcards) section for more info.
 
 - ### `<type preserve>`
 
@@ -574,3 +587,87 @@ namespace MyNamespace {
     </assembly>
 </linker>
 ```
+
+# Tips and tricks
+
+## Wildcards
+
+<sup>[&uarr; Back to table of contents.](#table-of-contents)</sup>
+
+UnityLinker supports wildcards (`*`) on the `fullname` attribute.
+
+The wildcard character, *, means "match any number of any characters (including 0 length)"
+
+Example usages:
+
+```xml
+<linker>
+    <!-- will match any assembly starting with "Newtonsoft."
+      for exampleL
+        Newtonsoft.Json
+        Newtonsoft.Json.Tests
+        Newtonsoft.Bson
+        Newtonsoft.Dson
+    -->
+    <assembly fullname="Newtonsoft.*" />
+
+    <assembly fullname="Newtonsoft.Json">
+        <!-- will match any type inside Newtonsoft.Json.Serialization
+          ending with "NamingStrategy" 
+          for example:
+            Newtonsoft.Json.Serialization.SnakeCaseNamingStrategy,
+            Newtonsoft.Json.Serialization.CamelCaseNamingStrategy
+            Newtonsoft.Json.Serialization.KebabCaseNamingStrategy
+        -->
+        <type fullname="Newtonsoft.Json.Serialization.*NamingStrategy" />
+
+    </assembly>
+
+    <assembly fullname="MyAssembly">
+        <!-- will match all anonymous types inside the assembly MyAssembly -->
+        <type fullname="&lt;&gt;f_AnonymousType*" />
+    </assembly>
+</linker>
+```
+
+## Property backing fields
+
+<sup>[&uarr; Back to table of contents.](#table-of-contents)</sup>
+
+//todo
+
+## Nested types
+
+<sup>[&uarr; Back to table of contents.](#table-of-contents)</sup>
+
+//todo
+
+## Anonymous types
+
+<sup>[&uarr; Back to table of contents.](#table-of-contents)</sup>
+
+//todo
+
+## Lambda/anonymous functions
+
+<sup>[&uarr; Back to table of contents.](#table-of-contents)</sup>
+
+//todo
+
+## Class constructors
+
+<sup>[&uarr; Back to table of contents.](#table-of-contents)</sup>
+
+//todo
+
+## Class finalizers
+
+<sup>[&uarr; Back to table of contents.](#table-of-contents)</sup>
+
+//todo
+
+## Out/in/ref parameters
+
+<sup>[&uarr; Back to table of contents.](#table-of-contents)</sup>
+
+//todo
