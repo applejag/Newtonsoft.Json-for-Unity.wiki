@@ -27,10 +27,12 @@ contain pages with how-to lists that solely aim at the official
 
 ### What you'll find here
 
-- ✔ Installation guide into your Unity project, via [UPM](Installation-via-UPM.md#installing-the-package),
+- ✔ Installation guide into your Unity project,
+  via [UPM][wiki-Installation-via-UPM],
+  [OpenUPM][wiki-Installation-via-OpenUPM],
   ~~UniGet, UnityPackage, and the Assets Store.~~ <sub>_Coming soon<sup>tm</sup>_</sub>
 
-- ✔ How to update the package, via [UPM](Installation-via-UPM.md#updating-the-package),
+- ✔ How to update the package, via [UPM][wiki-Updating-via-UPM],
   ~~UniGet, UnityPackage, and the Assets Store.~~ <sub>_Coming soon<sup>tm</sup>_</sub>
 
 - ✔ [How to fix various no ahead of time (AOT) errors][wiki-Fix-AOT-compilation-errors]
@@ -135,3 +137,4 @@ Happy Json parsing!
 [wiki-Fix-AOT-compilation-errors]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Fix-AOT-compilation-errors
 [wiki-Installation-via-UPM]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Installation-via-UPM
 [wiki-Installation-via-OpenUPM]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Installation-via-OpenUPM
+[wiki-Updating-via-UPM]:  https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Installation-via-UPM#Updating-the-package
