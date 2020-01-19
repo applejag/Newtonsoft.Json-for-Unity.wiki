@@ -1,7 +1,7 @@
 Unity Package Manager, or UPM for short, is Unity's new solution for managing
 packages so they don't need to be included inside the /Assets folder.
 
-<a href="https://openupm.com/"><img src="/images/openupm-icon-and-text.png" alt="OpenUPM icon" align="right" /></a>
+<a href="https://openupm.com/"><img src="images/openupm-icon-and-text.png" alt="OpenUPM icon" align="right" /></a>
 
 OpenUPM is wonderful initiative by [@favoyang][openupm-favoyang]
 that takes this one step further by providing a unified registry and
@@ -9,7 +9,7 @@ command-line tool for distributing various packages supporting UPM deployment.
 
 ## Prerequisites
 
-[![OpenUPM icon](/images/openupm-icon-16.png) OpenUPM-CLI][openupm-cli]
+[![OpenUPM icon](images/openupm-icon-16.png) OpenUPM-CLI][openupm-cli]
 
 ## Installing the package (Cloudsmith registry)
 
