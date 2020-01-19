@@ -14,7 +14,7 @@ all **IL2CPP builds (WebGL, iOS, Android, Windows, Mac OS X)** and portable .NET
 Available for installation with
 
 - [**Unity Package Manager (UPM)**][wiki-Installation-via-UPM]
-- [**OpenUPM**][wiki-Installation-via-OpenUPM] `new!`
+- [**OpenUPM** ![OpenUPM icon](images/openupm-icon-16.png)][wiki-Installation-via-OpenUPM] `new!`
 - ~~UniGet~~ _(coming soon)_
 - ~~Unity Asset packages~~ _(coming soon)_
 - ~~Unity Asset Store~~ _(coming soon)_
