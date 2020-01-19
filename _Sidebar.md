@@ -2,11 +2,15 @@
 
 - [Home][wiki-Home]
 - [About the versioning][wiki-About-the-versioning]
-- [What even is <abbr title="Ahead Of Time">AOT</abbr>?][wiki-What-even-is-AOT]
+- [What even is <abbr title="Ahead Of Time, a type of compilation phase">AOT</abbr>?][wiki-What-even-is-AOT]
 
 ### Getting started
 
-- [Installing via <abbr title="Unity Package Manager">UPM</abbr>][wiki-Installation-via-UPM]
+- [Installing via <abbr title="Unity Package Manager, included in Unity since 2018.1+">UPM</abbr>][wiki-Installation-via-UPM]
+- [Installing via <abbr title="OpenUPM: A very popular open source Unity package registry for UPM packages">OpenUPM</abbr> ![OpenUPM icon](images/openupm-icon-16.png)][wiki-Installation-via-OpenUPM]
+
+### Troubleshooting
+
 - [Fix AOT compilation errors][wiki-Fix-AOT-compilation-errors]  
   <sup>(↑ start here ↑)</sup>
   - [~using `AotHelper`][wiki-Fix-AOT-using-AotHelper]
@@ -34,6 +38,7 @@
 [wiki-Home]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Home
 [wiki-About-the-versioning]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/About-the-versioning
 [wiki-Installation-via-UPM]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Installation-via-UPM
+[wiki-Installation-via-OpenUPM]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Installation-via-OpenUPM
 [wiki-Fix-AOT-compilation-errors]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Fix-AOT-compilation-errors
 [wiki-Fix-AOT-using-AotHelper]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Fix-AOT-using-AotHelper
 [wiki-Fix-AOT-using-link.xml]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Fix-AOT-using-link.xml
