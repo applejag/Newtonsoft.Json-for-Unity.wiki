@@ -36,6 +36,8 @@ This is better explained below.
 
 ## Recommended reading
 
+<sup>[&uarr; Back to table of content.](#table-of-content)</sup>
+
 - [About the versioning](About-the-versioning.md) used here in
   Newtonsoft.Json-for-Unity, a page here on this wiki.
 - [Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow),
@@ -43,6 +45,8 @@ This is better explained below.
 - This page.
 
 ## All our branch types
+
+<sup>[&uarr; Back to table of content.](#table-of-content)</sup>
 
 ### Master branch <!-- omit in toc -->
 
@@ -83,6 +87,8 @@ Merge from JamesNK/Newtonsoft.Json that merge back into a release branch.
 
 ## LTS branches
 
+<sup>[&uarr; Back to table of content.](#table-of-content)</sup>
+
 ### Motivation
 
 Newtonsoft.Json-for-Unity provides support for not only the latest version of
@@ -102,10 +108,12 @@ to ultimately (but indirectly) be applied to the master and LTS branches.
 
 ## Work on release branch
 
+<sup>[&uarr; Back to table of content.](#table-of-content)</sup>
+
 You need a release branch to work on and you cannot push to master. Here's how
 to make sure you're doing it right:
 
-<img src="/images/branch-graph.png" alt="example branches graph" align="right" />
+<img src="../images/branch-graph.png" alt="example branches graph" align="right" />
 
 _Version 12.0.101 & 12.0.102 are used purely as examples._
 
@@ -152,6 +160,8 @@ The build script will handle deployment and tagging and such. Sit back, relax.
 
 ## Create a feature branch
 
+<sup>[&uarr; Back to table of content.](#table-of-content)</sup>
+
 Once you have a release branch acquired, create a feature branch based on the
 release branch.
 
@@ -165,6 +175,8 @@ checklist included in the description:
 
 ```md
 ## Status
+
+<sup>[&uarr; Back to table of content.](#table-of-content)</sup>
 
 - [ ] Applied to `master`
 - [ ] Applied to `lts/11`
@@ -184,6 +196,8 @@ And mark the checkboxes along the development of the feature.
 - Add a changelog line in the release PR description.
 
 ## Merging changes from JamesNKs repo
+
+<sup>[&uarr; Back to table of content.](#table-of-content)</sup>
 
 What will be a very common workflow is to merge the changes for a new version of
 the official JamesNK/Newtonsoft.Json package into this package so it can be
@@ -251,6 +265,8 @@ deployed with the identical changes.
 5. Done!
 
 ## Deploying changes to multiple branches, tips and tricks
+
+<sup>[&uarr; Back to table of content.](#table-of-content)</sup>
 
 Important knowledge of how to master, considering all these branches
 that all want to be up-to-date.

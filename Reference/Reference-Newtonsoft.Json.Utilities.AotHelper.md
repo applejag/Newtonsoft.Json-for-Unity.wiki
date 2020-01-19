@@ -36,6 +36,8 @@ ensure to always be compiled.
 
 ## AotHelper.Ensure
 
+<sup>[&uarr; Back to methods list.](#methods)</sup>
+
 ### Description
 
 Don't run action but let a compiler detect the code in action as an executable
@@ -127,6 +129,8 @@ Console output **without** above AotHelper.Ensure:
 
 ## AotHelper.EnsureType
 
+<sup>[&uarr; Back to methods list.](#methods)</sup>
+
 ### Description
 
 Ensures that the default constructor is compiled for a given type.
@@ -195,6 +199,8 @@ bar
 ```
 
 ## AotHelper.EnsureList
+
+<sup>[&uarr; Back to methods list.](#methods)</sup>
 
 ### Description
 
@@ -278,6 +284,8 @@ Console output:
 ```
 
 ## AotHelper.EnsureDictionary
+
+<sup>[&uarr; Back to methods list.](#methods)</sup>
 
 ### Description
 
