@@ -559,7 +559,7 @@ namespace MyNamespace {
     public class MethodExample {
         public void MyMethod1()
         {
-            MyMethod3(new {
+            MyMethod3(new[] {
                 DateTime.Now,
                 DateTime.Today
             });
