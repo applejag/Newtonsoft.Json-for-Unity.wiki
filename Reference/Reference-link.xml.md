@@ -73,7 +73,7 @@ This page includes a full reference list of how to use `link.xml` for all the di
 </tr>
 <tr>
 <th>Parent of</th>
-<td>type</td>
+<td>assembly</td>
 </tr>
 <tr>
 <th>Attributes</th>
@@ -352,10 +352,10 @@ signature
 
   Can be used instead of the `name` attribute to specify target field.
 
-  Signature follows the format `{field type} {field full name}`
+  Signature follows the format `{field type} {field name}`
   
   - "field type" — full name of the field type. Note that C# keywords (such as `int`) can not be used, but instead the full name of the type must be used (such as `System.Int32`).
-  - "field full name" — full name of the field which equals `{name of class including namespace}.{name of field}`
+  - "field name" — name of the field member.
 
 - ### `<field name>`
 
@@ -444,10 +444,10 @@ signature
 
   Can be used instead of the `name` attribute to specify target property.
 
-  Signature follows the format `{property type} {property full name}`
+  Signature follows the format `{property type} {property name}`
   
   - "property type" — full name of the property type. Note that C# keywords (such as `int`) can not be used, but instead the full name of the type must be used (such as `System.Int32`).
-  - "property full name" — full name of the property which equals `{name of class including namespace}.{name of property}`
+  - "property name" — name of the property member.
 
 - ### `<property name>`
 
@@ -524,10 +524,11 @@ signature
 
   Can be used instead of the `name` attribute to specify target method.
 
-  Signature follows the format `{method type} {method full name}`
+  Signature follows the format `{method type} {method name}({method parameter types})`
   
   - "method type" — full name of the method type. Note that C# keywords (such as `int`) can not be used, but instead the full name of the type must be used (such as `System.Int32`).
-  - "method full name" — full name of the method which equals `{name of class including namespace}.{name of method}`
+  - "method name" — name of the method member.
+  - "method parameter types" — comma separated list (no spaces) of the parameter types. Note that C# keywords (such as `int`) can not be used, but instead the full name of the type must be used (such as `System.Int32`).
 
   Specifying signature instead of name is a great way to distinguish between overloads, especially constructors.
 
