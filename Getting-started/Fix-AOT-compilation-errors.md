@@ -43,7 +43,7 @@ non-generic class | ✔ | ✔ | ✔
 generic class | ✔ | ✔ | ❌
 generic variants (ex: `List<MyClass>`) that's **only** referenced via reflection | ✔ | ❌ | ❌
 entire assembly | ❌ | ✔ | ✔
-members (methods, fields, properties) | ✔[\[1\]][1] | ✔ | ✔
+members (methods, fields, properties) | ✔ | ✔ | ✔
 inaccessible types (ex: `private` or `internal` classes/members) | ❌ | ✔ | ❌
 read-only code (ex: precompiled DLLs, or C# source code from UPM packages) | ✔ | ✔ | ❌
 | |
@@ -53,7 +53,6 @@ errors when misconfigured, i.e. known to be correctly configured before trying t
 configs for multiple types can be placed in a single file | ✔ | ✔ | ❌
 does not need to reference UnityEngine.dll | ✔ | ✔ | ✔
 
-[1]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Reference-Newtonsoft.Json.Utilities.AotHelper#aothelperensure
 [wiki-Fix-AOT-compilation-errors]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Fix-AOT-compilation-errors
 [wiki-Fix-AOT-using-AotHelper]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Fix-AOT-using-AotHelper
 [wiki-Fix-AOT-using-link.xml]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Fix-AOT-using-link.xml
