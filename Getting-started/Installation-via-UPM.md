@@ -1,5 +1,7 @@
-Unity Package Manager, or UPM for short, is Unity's new solution for managing
-packages so they don't need to be included inside the /Assets folder.
+> _Unity Package Manager, or UPM for short, is Unity's new solution for managing
+> packages so they don't need to be included inside the /Assets folder._
+> 
+> Have a look at the [Unity Package Manager docs][upm-docs] for more info.
 
 Like many other similar systems (such as NPM, NuGet, Maven), you only reference
 the package name (and optionally from which registry to find it). The benefit of

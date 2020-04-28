@@ -6,13 +6,19 @@
 
 ### Getting started
 
-- [Installing via <abbr title="Unity Package Manager, included in Unity since 2018.1+">UPM</abbr>][wiki-Installation-via-UPM]
-- [Installing via <abbr title="OpenUPM: A very popular open source Unity package registry for UPM packages">OpenUPM</abbr> ![OpenUPM icon](images/openupm-icon-16.png)][wiki-Installation-via-OpenUPM]
+- Install Newtonsoft.Json
+  - [~via <abbr title="Unity Package Manager, included in Unity since 2018.1+">UPM</abbr>][wiki-Installation-via-UPM]
+  - [~via <abbr title="OpenUPM: A very popular open source Unity package registry for UPM packages">OpenUPM</abbr> ![OpenUPM icon](images/openupm-icon-16.png)][wiki-Installation-via-OpenUPM]
+
+<!--
+- Install converters for Unity
+  - [~via UPM][wiki-Install-Converters-via-UPM]
+  - [~via OpenUPM ![OpenUPM icon](images/openupm-icon-16.png)][wiki-Install-Converters-via-OpenUPM]
+-->
 
 ### Troubleshooting
 
-- [Fix AOT compilation errors][wiki-Fix-AOT-compilation-errors]  
-  <sup>(↑ start here ↑)</sup>
+- [Fix AOT compilation errors][wiki-Fix-AOT-compilation-errors]
   - [~using `AotHelper`][wiki-Fix-AOT-using-AotHelper]
   - [~using `link.xml`][wiki-Fix-AOT-using-link.xml]
 
@@ -39,6 +45,8 @@
 [wiki-About-the-versioning]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/About-the-versioning
 [wiki-Installation-via-UPM]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Installation-via-UPM
 [wiki-Installation-via-OpenUPM]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Installation-via-OpenUPM
+[wiki-Install-Converters-via-UPM]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Install-Converters-via-UPM
+[wiki-Install-Converters-via-OpenUPM]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Install-Converters-via-OpenUPM
 [wiki-Fix-AOT-compilation-errors]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Fix-AOT-compilation-errors
 [wiki-Fix-AOT-using-AotHelper]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Fix-AOT-using-AotHelper
 [wiki-Fix-AOT-using-link.xml]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Fix-AOT-using-link.xml
