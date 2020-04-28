@@ -11,21 +11,22 @@ command-line tool for distributing various packages supporting UPM deployment.
 
 ## Versioning format
 
-👀 Not using semantic versioning! *Be aware of my crazy versioning scheme!*
+👀 *Be aware of my crazy versioning scheme!*
 
-To use the package with Newtonsoft.Json, you must match the **Major** component of
-the versions for it to compile. The rest of the components are reserved for
-the iterations of the converters package, `Newtonsoft.Json-for-Unity.Converters`.
+**Not using semantic versioning.** As Unity does not support assembly binding
+redirects, this repo was forced to have multiple releases one for each version
+of Newtonsoft.Json.
 
-![explanation of version][converters-version-explanation.png]
+As Newtonsoft.Json assemblies only have major version defined
+(ex: 12.0.1, 12.0.2, and 12.0.3 all technically have assembly version 12.0.0.0)
+then we are able to abuse that and only having to re-publish this package once
+for every major Json .NET version.
 
-Example: To get a compatible mix of the official Json.<span></span>NET 12.0.1, you would get..
+Therefore, the major version is reserved to mimic the Newtonsoft.Json major
+version. As such, we're masking out the major in our versions.
 
-- jillejr.newtonsoft.json-for-unity 12.0.1*xx*
-- jillejr.newtonsoft.json-for-unity.converters 12.*xx.xx*
-
-As long as the **major** version matches, i.e. the first integer in version
-components, then it **will all work fine**.
+- The first release of Newtonsoft.Json-for-Unity.Converters is `x.1.0`.
+- To use together with Newtonsoft.Json 12.0.3, use the UPM version `12.1.0`
 
 ## Prerequisites
 
