@@ -9,25 +9,6 @@ OpenUPM is wonderful initiative by [@favoyang][openupm-favoyang]
 that takes this one step further by providing a unified registry and
 command-line tool for distributing various packages supporting UPM deployment.
 
-## Versioning format
-
-👀 *Be aware of my crazy versioning scheme!*
-
-**Not using semantic versioning.** As Unity does not support assembly binding
-redirects, this repo was forced to have multiple releases one for each version
-of Newtonsoft.Json.
-
-As Newtonsoft.Json assemblies only have major version defined
-(ex: 12.0.1, 12.0.2, and 12.0.3 all technically have assembly version 12.0.0.0)
-then we are able to abuse that and only having to re-publish this package once
-for every major Json .NET version.
-
-Therefore, the major version is reserved to mimic the Newtonsoft.Json major
-version. As such, we're masking out the major in our versions.
-
-- The first release of Newtonsoft.Json-for-Unity.Converters is `x.1.0`.
-- To use together with Newtonsoft.Json 12.0.3, use the UPM version `12.1.0`
-
 ## Prerequisites
 
 1. You already have installed Newtonsoft.Json installed to your Unity project.
