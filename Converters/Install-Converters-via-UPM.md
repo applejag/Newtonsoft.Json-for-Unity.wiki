@@ -18,7 +18,7 @@ to successfully read and write JSON data that uses Unity types, such as
 2. You already have installed Newtonsoft.Json installed to your Unity project.
 
     You may visit the any of the
-    "Getting started > Install Newtonsoft.Json-for-Unity"
+    **"Getting started > Install Newtonsoft.Json-for-Unity"**
     wiki pages to install that beforehand.
 
 ## Installing the package

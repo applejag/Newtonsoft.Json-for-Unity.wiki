@@ -14,7 +14,7 @@ command-line tool for distributing various packages supporting UPM deployment.
 1. You already have installed Newtonsoft.Json installed to your Unity project.
 
     You may visit the any of the
-    "Getting started > Install Newtonsoft.Json-for-Unity"
+    **"Getting started > Install Newtonsoft.Json-for-Unity"**
     wiki pages to install that beforehand.
 
 2. [![OpenUPM icon](images/openupm-icon-16.png) OpenUPM-CLI][openupm-cli]
