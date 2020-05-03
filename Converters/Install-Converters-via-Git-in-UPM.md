@@ -40,7 +40,7 @@ to successfully read and write JSON data that uses Unity types, such as
   "dependencies": {
     "jillejr.newtonsoft.json-for-unity.converters": "https://github.com/jilleJr/Newtonsoft.Json-for-Unity.Converters.git#1.0.0",
 
-    /* ... rest of Unity packages ... */
+    /* ... rest of Unity packages ... */
   }
 }
 ```
@@ -69,7 +69,7 @@ Sample changeset:
 -    "jillejr.newtonsoft.json-for-unity.converters": "https://github.com/jilleJr/Newtonsoft.Json-for-Unity.Converters.git#1.0.0",
 +    "jillejr.newtonsoft.json-for-unity.converters": "https://github.com/jilleJr/Newtonsoft.Json-for-Unity.Converters.git#1.1.0",
 
-    /* ... rest of Unity packages ... */
+    /* ... rest of Unity packages ... */
   },
   "lock": {
 -    "jillejr.newtonsoft.json-for-unity.converters": {
