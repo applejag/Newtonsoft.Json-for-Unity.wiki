@@ -63,6 +63,7 @@ Done!
 Sample changeset:
 
 ```diff
+@@ Packages/manifest.json @@
 {
   "dependencies": {
 -    "jillejr.newtonsoft.json-for-unity.converters": "https://github.com/jilleJr/Newtonsoft.Json-for-Unity.Converters.git#1.0.0",
