@@ -12,9 +12,11 @@ procedures in the process.
 
 Have a look at the [Unity Package Manager docs][upm-docs] for more info.
 
-## Installing the package
+## Prerequisites
 
-> Requires Unity Editor `2018.1` or above, as UPM was first shipped with `2018.1`.
+1. Requires Unity Editor `2018.1` or above, as UPM was first shipped with `2018.1`.
+
+## Installing the package
 
 Open `<project>/Packages/manifest.json`, add scope for `jillejr`, then add the
 package in the list of dependencies.

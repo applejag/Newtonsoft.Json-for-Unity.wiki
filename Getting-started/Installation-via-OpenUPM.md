@@ -11,13 +11,11 @@ command-line tool for distributing various packages supporting UPM deployment.
 
 ## Prerequisites
 
-[![OpenUPM icon](images/openupm-icon-16.png) OpenUPM-CLI][openupm-cli]
+1. Requires Unity Editor `2018.1` or above, as UPM was first shipped with `2018.1`.
+
+2. [![OpenUPM icon](images/openupm-icon-16.png) OpenUPM-CLI][openupm-cli]
 
 ## Installing the package (Cloudsmith registry)
-
-> Requires Unity Editor `2018.1` or above, as UPM was first shipped with `2018.1`.
-
-> ✔ This is the recommended solution.
 
 Run the following on the command line:
 

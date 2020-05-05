@@ -11,19 +11,17 @@ command-line tool for distributing various packages supporting UPM deployment.
 
 ## Prerequisites
 
-1. You already have installed Newtonsoft.Json installed to your Unity project.
+1. Requires Unity Editor `2018.1` or above, as UPM was first shipped with `2018.1`.
+
+2. You already have installed Newtonsoft.Json installed to your Unity project.
 
     You may visit the any of the
     **"Getting started > Install Newtonsoft.Json-for-Unity"**
     wiki pages to install that beforehand.
 
-2. [![OpenUPM icon](images/openupm-icon-16.png) OpenUPM-CLI][openupm-cli]
+3. [![OpenUPM icon](images/openupm-icon-16.png) OpenUPM-CLI][openupm-cli]
 
 ## Installing the package (Cloudsmith registry)
-
-> Requires Unity Editor `2018.1` or above, as UPM was first shipped with `2018.1`.
-
-> ✔ This is the recommended solution.
 
 Run the following on the command line:
 
