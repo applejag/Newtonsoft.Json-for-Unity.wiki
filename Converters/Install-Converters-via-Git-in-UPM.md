@@ -24,22 +24,14 @@ to successfully read and write JSON data that uses Unity types, such as
     **"Getting started > Install Newtonsoft.Json-for-Unity"**
     wiki pages to install that beforehand.
 
-## Finding your version
-
-No matter if you're installing or updating, you will be wanting to know which
-version you will install beforehand.
-
-1. First go to the list of tags:
-    <https://github.com/jilleJr/Newtonsoft.Json-for-Unity.Converters/tags>
-
-2. To install to Unity using UPM via Git, you want to find a tag that starts
-    with `upm/*`. For example `upm/1.0.0`
-
 ## Installing the package
 
-1. First find the version you wish to install as instructed above.
+1. Find your version in the list of tags:
+    <https://github.com/jilleJr/Newtonsoft.Json-for-Unity.Converters/tags>
 
-2. Open `<project>/Packages/manifest.json`, add the package in the list of
+2. First find the version you wish to install as instructed above.
+
+3. Open `<project>/Packages/manifest.json`, add the package in the list of
     dependencies.
 
 À la:
@@ -47,7 +39,7 @@ version you will install beforehand.
 ```json
 {
   "dependencies": {
-    "jillejr.newtonsoft.json-for-unity.converters": "https://github.com/jilleJr/Newtonsoft.Json-for-Unity.Converters.git#upm/1.0.0",
+    "jillejr.newtonsoft.json-for-unity.converters": "https://github.com/jilleJr/Newtonsoft.Json-for-Unity.Converters.git#1.0.0",
 
     /* ... rest of Unity packages ... */
   }
@@ -58,11 +50,12 @@ Done!
 
 ## Updating the package
 
-1. First find the version you wish to update to as instructed above.
+1. Find which version you want to upgrade to in the list of tags:
+    <https://github.com/jilleJr/Newtonsoft.Json-for-Unity.Converters/tags>
 
 2. Open `<project>/Packages/manifest.json`, change the version of the package in
     the list of dependencies by changing the value after the pound sign.
-    For example, from `#upm/1.0.0` to `#upm/1.1.0`.
+    For example, from `#1.0.0` to `#1.1.0`.
 
 3. Then also remove the version lock for the package to force UPM to fetch the
     new version of the package.
@@ -73,15 +66,15 @@ Sample changeset:
 @@ Packages/manifest.json @@
 {
   "dependencies": {
--    "jillejr.newtonsoft.json-for-unity.converters": "https://github.com/jilleJr/Newtonsoft.Json-for-Unity.Converters.git#upm/1.0.0",
-+    "jillejr.newtonsoft.json-for-unity.converters": "https://github.com/jilleJr/Newtonsoft.Json-for-Unity.Converters.git#upm/1.1.0",
+-    "jillejr.newtonsoft.json-for-unity.converters": "https://github.com/jilleJr/Newtonsoft.Json-for-Unity.Converters.git#1.0.0",
++    "jillejr.newtonsoft.json-for-unity.converters": "https://github.com/jilleJr/Newtonsoft.Json-for-Unity.Converters.git#1.1.0",
 
     /* ... rest of Unity packages ... */
   },
   "lock": {
 -    "jillejr.newtonsoft.json-for-unity.converters": {
 -      "hash": "9b9871e395be2f53e53f830af9ab586ee6e1ee3d",
--      "revision": "upm/1.0.0"
+-      "revision": "1.0.0"
 -    }
   }
 }

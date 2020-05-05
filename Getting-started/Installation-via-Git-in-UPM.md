@@ -12,20 +12,10 @@ This guide shows how to install Newtonsoft.Json-for-Unity using Git via UPM.
 2. Git installed on your machine. See download instructions here:
     <https://git-scm.com/downloads>
 
-## Finding your version
-
-No matter if you're installing or updating, you will be wanting to know which
-version you will install beforehand.
-
-1. First go to the list of tags:
-    <https://github.com/jilleJr/Newtonsoft.Json-for-Unity/tags>
-
-2. To install to Unity using UPM via Git, you want to find a tag that starts
-    with `upm/*`. For example `upm/12.0.301`
-
 ## Installing the package
 
-1. First find the version you wish to install as instructed above.
+1. Find your version in the list of tags:
+    <https://github.com/jilleJr/Newtonsoft.Json-for-Unity/tags>
 
 2. Open `<project>/Packages/manifest.json`, add the package in the list of
     dependencies, replacing the tag after the hash sign (`#`) with your version
@@ -36,7 +26,7 @@ version you will install beforehand.
 ```json
 {
   "dependencies": {
-    "jillejr.newtonsoft.json-for-unity": "https://github.com/jilleJr/Newtonsoft.Json-for-Unity.git#upm/12.0.301",
+    "jillejr.newtonsoft.json-for-unity": "https://github.com/jilleJr/Newtonsoft.Json-for-Unity.git#12.0.301",
 
     /* ... rest of Unity packages ... */
   }
@@ -47,11 +37,12 @@ Done!
 
 ## Updating the package
 
-1. First find the version you wish to update to as instructed above.
+1. Find which version you want to upgrade to in the list of tags:
+    <https://github.com/jilleJr/Newtonsoft.Json-for-Unity/tags>
 
 2. Open `<project>/Packages/manifest.json`, change the version of the package in
     the list of dependencies by changing the value after the hash sign.
-    For example, from `#upm/12.0.101` to `#upm/12.0.301`.
+    For example, from `#12.0.101` to `#12.0.301`.
 
 3. Then also remove the version lock for the package to force UPM to fetch the
     new version of the package.
@@ -62,15 +53,15 @@ Sample changeset:
 @@ Packages/manifest.json @@
 {
   "dependencies": {
--    "jillejr.newtonsoft.json-for-unity": "https://github.com/jilleJr/Newtonsoft.Json-for-Unity.git#upm/12.0.101",
-+    "jillejr.newtonsoft.json-for-unity": "https://github.com/jilleJr/Newtonsoft.Json-for-Unity.git#upm/12.0.301",
+-    "jillejr.newtonsoft.json-for-unity": "https://github.com/jilleJr/Newtonsoft.Json-for-Unity.git#12.0.101",
++    "jillejr.newtonsoft.json-for-unity": "https://github.com/jilleJr/Newtonsoft.Json-for-Unity.git#12.0.301",
 
     /* ... rest of Unity packages ... */
   },
   "lock": {
 -    "jillejr.newtonsoft.json-for-unity": {
 -      "hash": "9b9871e395be2f53e53f830af9ab586ee6e1ee3d",
--      "revision": "upm/12.0.101"
+-      "revision": "12.0.101"
 -    }
   }
 }
