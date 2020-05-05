@@ -33,7 +33,11 @@ openupm --registry https://npm.cloudsmith.io/jillejr/newtonsoft-json-for-unity/ 
 
 ## Installing the package (OpenUPM registry)
 
-//not yet available
+Run the following on the command line:
+
+```sh
+openupm add jillejr.newtonsoft.json-for-unity.converters
+```
 
 ## Updating the package
 
