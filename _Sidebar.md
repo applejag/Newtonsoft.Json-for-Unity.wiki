@@ -12,13 +12,11 @@
   - [~via <abbr title="OpenUPM: A very popular open source Unity package registry for UPM packages">OpenUPM</abbr> ![OpenUPM icon](images/openupm-icon-16.png)][wiki-Installation-via-OpenUPM]
   - [~via Git in UPM][wiki-Installation-via-Git-in-UPM]
 
-<!--
 - Install converters for Unity `new!`
   - [~via UPM][wiki-Install-Converters-via-UPM]  
     <sup>&uarr; recommended &uarr;</sup>
   - [~via OpenUPM ![OpenUPM icon](images/openupm-icon-16.png)][wiki-Install-Converters-via-OpenUPM]
   - [~via Git in UPM][wiki-Install-Converters-via-Git-in-UPM]
--->
 
 ### Troubleshooting
 
