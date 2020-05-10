@@ -23,6 +23,8 @@ Run the following on the command line:
 openupm --registry https://npm.cloudsmith.io/jillejr/newtonsoft-json-for-unity/ add jillejr.newtonsoft.json-for-unity
 ```
 
+This installs the latest package from <https://cloudsmith.io/~jillejr/repos/newtonsoft-json-for-unity/packages/?q=name%3A%27%5Ejillejr.newtonsoft.json-for-unity%24%27>
+
 ## Installing the package (OpenUPM registry)
 
 Run the following on the command line:
@@ -30,6 +32,8 @@ Run the following on the command line:
 ```sh
 openupm add jillejr.newtonsoft.json-for-unity
 ```
+
+This installs the latest package from <https://openupm.com/packages/jillejr.newtonsoft.json-for-unity/>
 
 ## Updating the package
 
