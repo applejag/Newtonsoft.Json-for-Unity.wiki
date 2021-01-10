@@ -25,8 +25,13 @@
 ### Reference
 
 - [`AotHelper` reference][wiki-Reference-Newtonsoft.Json.Utilities.AotHelper]
-- [`link.xml` reference][wiki-Reference-link.xml]
-  - [`link.xml` tips & tricks][wiki-Reference-link.xml-tips-and-tricks]
+  
+### `link.xml`
+
+- [Reference][wiki-link.xml-Reference]
+- [Embed `link.xml` in UPM package][wiki-link.xml-Embed-link.xml-in-UPM-package.md]
+- [Wildcards][wiki-link.xml-Wildcards]
+- [Property backing fields][wiki-link.xml-Property-backing-fields]
 
 ### Contributing
 
@@ -42,21 +47,23 @@
 - [Src/Newtonsoft.Json-for-Unity.Tests/README.md](https://github.com/jilleJr/Newtonsoft.Json-for-Unity/blob/master/Src/Newtonsoft.Json-for-Unity.Tests/README.md)
 - [THIRD-PARTY-NOTICES.md](https://github.com/jilleJr/Newtonsoft.Json-for-Unity/blob/master/THIRD-PARTY-NOTICES.md)
 
-[wiki-Home]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Home
 [wiki-About-the-versioning]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/About-the-versioning
-[wiki-Installation-via-UPM]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Installation-via-UPM
-[wiki-Installation-via-OpenUPM]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Installation-via-OpenUPM
-[wiki-Installation-via-Git-in-UPM]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Installation-via-Git-in-UPM
-[wiki-Install-Converters-via-Git-in-UPM]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Install-Converters-via-Git-in-UPM
-[wiki-Install-Converters-via-OpenUPM]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Install-Converters-via-OpenUPM
-[wiki-Install-Converters-via-UPM]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Install-Converters-via-UPM
+[wiki-Code-style]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Code-style
 [wiki-Fix-AOT-compilation-errors]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Fix-AOT-compilation-errors
 [wiki-Fix-AOT-using-AotHelper]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Fix-AOT-using-AotHelper
 [wiki-Fix-AOT-using-link.xml]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Fix-AOT-using-link.xml
+[wiki-Home]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Home
 [wiki-How-to-contribute]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/How-to-contribute
+[wiki-Install-Converters-via-Git-in-UPM]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Install-Converters-via-Git-in-UPM
+[wiki-Install-Converters-via-OpenUPM]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Install-Converters-via-OpenUPM
+[wiki-Install-Converters-via-UPM]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Install-Converters-via-UPM
+[wiki-Installation-via-Git-in-UPM]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Installation-via-Git-in-UPM
+[wiki-Installation-via-OpenUPM]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Installation-via-OpenUPM
+[wiki-Installation-via-UPM]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Installation-via-UPM
+[wiki-link.xml-Embed-link.xml-in-UPM-package]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Embed-link.xml-in-UPM-package
+[wiki-link.xml-Reference]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Reference-link.xml
+[wiki-link.xml-Wildcards]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Wildcards
+[wiki-link.xml-Property-backing-fields]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Property-backing-fields
 [wiki-Reference-Newtonsoft.Json.Utilities.AotHelper]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Reference-Newtonsoft.Json.Utilities.AotHelper
-[wiki-Reference-link.xml-tips-and-tricks]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/link.xml-tips-and-tricks
-[wiki-Reference-link.xml]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Reference-link.xml
 [wiki-What-even-is-AOT]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/What-even-is-AOT
-[wiki-Code-style]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Code-style
 [wiki-Working-with-branches]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Working-with-branches

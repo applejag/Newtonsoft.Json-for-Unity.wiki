@@ -587,6 +587,5 @@ namespace MyNamespace {
 
 # Tips and tricks
 
-This section has been moved to its own page:
-
-**[`link.xml` tips and tricks](https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/link.xml-tips-and-tricks)**
+This section has been split up into multiple pages. See the sidebar for what
+you're searching for.
