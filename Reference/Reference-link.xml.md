@@ -20,43 +20,38 @@ To quote [Unity docs on Bytecode Stripping](https://docs.unity3d.com/Manual/IL2C
 
 This page includes a full reference list of how to use `link.xml` for all the different possible scenarios, that's not necessarily written in the Unity docs.
 
+<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
 ## Table of contents
 
 - [Where to place the `link.xml`](#where-to-place-the-linkxml)
 - [Xml elements](#xml-elements)
-  - [The `<linker>` element](#the-linker-element)
-  - [The `<assembly>` element](#the-assembly-element)
-  - [The `<type>` element](#the-type-element)
-  - [The `<event>` element](#the-event-element)
-  - [The `<field>` element](#the-field-element)
-  - [The `<property>` element](#the-property-element)
-  - [The `<method>` element](#the-method-element)
+    - [The `<linker>` element](#the-linker-element)
+    - [The `<assembly>` element](#the-assembly-element)
+    - [The `<type>` element](#the-type-element)
+    - [The `<event>` element](#the-event-element)
+    - [The `<field>` element](#the-field-element)
+    - [The `<property>` element](#the-property-element)
+    - [The `<method>` element](#the-method-element)
 - [Tips and tricks](#tips-and-tricks)
-  - [Wildcards](#wildcards)
-  - [Nested types](#nested-types)
-  - [Property backing fields](#property-backing-fields)
-  - [Anonymous types](#anonymous-types)
-  - [Lambda/anonymous functions](#lambdaanonymous-functions)
-  - [Class operator methods](#class-operator-methods)
-  - [Class constructors](#class-constructors)
-  - [Class finalizers](#class-finalizers)
-  - [Out/in/ref parameters](#outinref-parameters)
+
+<!-- markdown-toc end -->
 
 # Where to place the `link.xml`
 
 <sup>[&uarr; Back to table of contents.](#table-of-contents)</sup>
 
-## ✔ Where Unity linker DOES looks for `link.xml` files <!-- omit in toc -->
+**✔ Where Unity linker DOES looks for `link.xml` files**
 
-- Assets/ folder
-- Any subdirectory of the Assets/ folder
-- Any embedded package within then Packages/ folder
-- Any subdirectory within an embedded package
+- `Assets/` folder
+- Any subdirectory of the `Assets/` folder
+- Any subdirectory within an embedded package inside then `Packages/` folder
+- Any embedded resource in assemblies that has the same as the assembly, but with the extension `.xml`
 
-## ❌ Where Unity linker DOES NOT look for `link.xml` files <!-- omit in toc -->
+**❌ Where Unity linker DOES NOT look for `link.xml` files**
 
 - Project root
 - Any subdirectory except Assets/
+- Referenced packages added via UPM. I.e. all packages that are saved in `Library/PackageCache/\*`
 
 # Xml elements
 
@@ -163,7 +158,7 @@ windowsruntime
 
   When defining preservations for a Windows Runtime Metadata (.winmd) assembly, you must add the `windowsruntime="true"` attribute to the <assembly> element in the `link.xml` file:
 
-### Example using assembly name <!-- omit in toc -->
+**Example using assembly name**
 
 ```xml
 <linker>
@@ -172,7 +167,7 @@ windowsruntime
 </linker>
 ```
 
-### Example using assembly strong name <!-- omit in toc -->
+**Example using assembly strong name**
 
 ```xml
 <linker>
@@ -292,7 +287,7 @@ signature
   - `sre` — Excluded when targeting the IL2CPP scripting backend.
   - `com` — Excluded when targeting platforms that do not support COM.
 
-### Example <!-- omit in toc -->
+**Example**
 
 ```cs
 using System;
@@ -374,7 +369,7 @@ signature
   - `sre` — Excluded when targeting the IL2CPP scripting backend.
   - `com` — Excluded when targeting platforms that do not support COM.
 
-### Example <!-- omit in toc -->
+**Example**
 
 ```cs
 using System.Collections.Generic;
@@ -466,7 +461,7 @@ signature
   - `sre` — Excluded when targeting the IL2CPP scripting backend.
   - `com` — Excluded when targeting platforms that do not support COM.
 
-### Example <!-- omit in toc -->
+**Example**
 
 ```cs
 using System.Collections.Generic;
@@ -549,7 +544,7 @@ signature
   - `sre` — Excluded when targeting the IL2CPP scripting backend.
   - `com` — Excluded when targeting platforms that do not support COM.
 
-### Example <!-- omit in toc -->
+**Example**
 
 ```cs
 using System;
@@ -592,113 +587,6 @@ namespace MyNamespace {
 
 # Tips and tricks
 
-## Wildcards
+This section has been moved to its own page:
 
-<sup>[&uarr; Back to table of contents.](#table-of-contents)</sup>
-
-UnityLinker supports wildcards (`*`) on the `fullname` attribute.
-
-The wildcard character, *, means "match any number of any characters (including 0 length)"
-
-Example usages:
-
-```xml
-<linker>
-    <!-- will match any assembly starting with "Newtonsoft."
-      for exampleL
-        Newtonsoft.Json
-        Newtonsoft.Json.Tests
-        Newtonsoft.Bson
-        Newtonsoft.Dson
-    -->
-    <assembly fullname="Newtonsoft.*" />
-
-    <assembly fullname="Newtonsoft.Json">
-        <!-- will match any type inside Newtonsoft.Json.Serialization
-          ending with "NamingStrategy" 
-          for example:
-            Newtonsoft.Json.Serialization.SnakeCaseNamingStrategy,
-            Newtonsoft.Json.Serialization.CamelCaseNamingStrategy
-            Newtonsoft.Json.Serialization.KebabCaseNamingStrategy
-        -->
-        <type fullname="Newtonsoft.Json.Serialization.*NamingStrategy" />
-
-    </assembly>
-
-    <assembly fullname="MyAssembly">
-        <!-- will match all anonymous types inside the assembly MyAssembly -->
-        <type fullname="&lt;&gt;f_AnonymousType*" />
-    </assembly>
-</linker>
-```
-
-## Nested types
-
-<sup>[&uarr; Back to table of contents.](#table-of-contents)</sup>
-
-//todo
-
-## Property backing fields
-
-<sup>[&uarr; Back to table of contents.](#table-of-contents)</sup>
-
-Specifying a `<property>` element should be enough to target a backing field,
-but if for some reason that is not enough you can in addition target the backing
-field separately.
-
-```cs
-namespace MyAssembly {
-    public class MyClass {
-        public int MyProperty1 { get; set; }
-        public int MyProperty2 { get; set; }
-    }
-}
-```
-
-```xml
-<linker>
-    <assembly fullname="MyAssembly">
-        <type fullname="MyAssembly.MyClass">
-            <!-- the name of a backing field is "<PropertyName>k_BackingField" -->
-            <field name="&lt;MyProperty1&gt;k_BackingField" />
-            <field signature="System.Int32 &lt;MyProperty2&gt;k_BackingField" />
-        </type>
-    </assembly>
-</linker>
-```
-
-## Anonymous types
-
-<sup>[&uarr; Back to table of contents.](#table-of-contents)</sup>
-
-//todo
-
-## Lambda/anonymous functions
-
-<sup>[&uarr; Back to table of contents.](#table-of-contents)</sup>
-
-//todo
-
-## Class operator methods
-
-<sup>[&uarr; Back to table of contents.](#table-of-contents)</sup>
-
-//todo
-
-## Class constructors
-
-<sup>[&uarr; Back to table of contents.](#table-of-contents)</sup>
-
-//todo
-
-## Class finalizers
-
-<sup>[&uarr; Back to table of contents.](#table-of-contents)</sup>
-
-//todo
-
-## Out/in/ref parameters
-
-<sup>[&uarr; Back to table of contents.](#table-of-contents)</sup>
-
-//todo
+**[`link.xml` tips and tricks](https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/link.xml-tips-and-tricks)**
