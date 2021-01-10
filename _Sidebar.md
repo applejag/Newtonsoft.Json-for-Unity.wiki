@@ -29,7 +29,7 @@
 ### `link.xml`
 
 - [Reference][wiki-link.xml-Reference]
-- [Embed `link.xml` in UPM package][wiki-link.xml-Embed-link.xml-in-UPM-package.md]
+- [Embed `link.xml` in UPM package][wiki-link.xml-Embed-link.xml-in-UPM-package]
 - [Wildcards][wiki-link.xml-Wildcards]
 - [Property backing fields][wiki-link.xml-Property-backing-fields]
 
