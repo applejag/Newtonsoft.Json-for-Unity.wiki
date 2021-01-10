@@ -5,15 +5,13 @@
 ### Getting started
 
 - Install Newtonsoft.Json
-  - [~via <abbr title="UPM: Unity Package Manager, included in Unity since 2018.1+">UPM</abbr>][wiki-Installation-via-UPM]  
-    <sup>&uarr; recommended &uarr;</sup>
   - [~via <abbr title="OpenUPM: A very popular open source Unity package registry for UPM packages">OpenUPM</abbr> ![OpenUPM icon](images/openupm-icon-16.png)][wiki-Installation-via-OpenUPM]
+  - [~via <abbr title="UPM: Unity Package Manager, included in Unity since 2018.1+">UPM</abbr>][wiki-Installation-via-UPM]  
   - [~via Git in UPM][wiki-Installation-via-Git-in-UPM]
 
 - Install converters for Unity `new!`
-  - [~via UPM][wiki-Install-Converters-via-UPM]  
-    <sup>&uarr; recommended &uarr;</sup>
   - [~via OpenUPM ![OpenUPM icon](images/openupm-icon-16.png)][wiki-Install-Converters-via-OpenUPM]
+  - [~via UPM][wiki-Install-Converters-via-UPM]  
   - [~via Git in UPM][wiki-Install-Converters-via-Git-in-UPM]
 
 ### Troubleshooting
