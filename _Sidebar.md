@@ -26,7 +26,7 @@
 
 - [`AotHelper` reference][wiki-Reference-Newtonsoft.Json.Utilities.AotHelper]
   
-### `link.xml`
+### link.xml
 
 - [Reference][wiki-link.xml-Reference]
 - [Embed `link.xml` in UPM package][wiki-link.xml-Embed-link.xml-in-UPM-package]
