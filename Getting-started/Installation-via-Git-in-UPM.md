@@ -26,7 +26,7 @@ This guide shows how to install Newtonsoft.Json-for-Unity using Git via UPM.
 ```json
 {
   "dependencies": {
-    "jillejr.newtonsoft.json-for-unity": "https://github.com/jilleJr/Newtonsoft.Json-for-Unity.git#12.0.301",
+    "jillejr.newtonsoft.json-for-unity": "https://github.com/jilleJr/Newtonsoft.Json-for-Unity.git#12.0.302",
 
     /* ... rest of Unity packages ... */
   }
