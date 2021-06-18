@@ -16,6 +16,8 @@ You have some options:
 4. Generating a dynamic `link.xml` at build-time using
    [`IUnityLinkerProcessor.GenerateAdditionalLinkXmlFile`](https://docs.unity3d.com/2019.4/Documentation/ScriptReference/Build.IUnityLinkerProcessor.GenerateAdditionalLinkXmlFile.html)
    which seems to be supported from 2019.3 and later, according to the docs.
+   A rough example of this can be found
+   [over at the Unity forums by bobbaluba.](https://forum.unity.com/threads/the-current-state-of-link-xml-in-packages.995848/#post-7223887)
 
 We will be going through option 2.
 
