@@ -76,7 +76,7 @@ This is especially important when it comes to generic types.
 
 Whereas using `link.xml` you can tell IL2CPP not to strip away `MyClass<double>`,
 but that does not matter if it has not been compiled to begin with.
-Using `AotHelper` then we tell the C# to IL compiler (usually Mono) to ensure
+Using `AotHelper` then we tell the C# to IL compiler (usually csc or msc) to ensure
 that `MyClass` of the generic type `double` is in fact also AOT compiled, at the
 same time it's implicitly letting IL2CPP know to not strip it away.
 
