@@ -5,11 +5,16 @@
 ### Getting started
 
 - Install Newtonsoft.Json
-  - [~via <abbr title="OpenUPM: A very popular open source Unity package registry for UPM packages">OpenUPM</abbr> ![OpenUPM icon](images/openupm-icon-16.png)][wiki-Installation-via-OpenUPM]
-  - [~via <abbr title="UPM: Unity Package Manager, included in Unity since 2018.1+">UPM</abbr>][wiki-Installation-via-UPM]  
-  - [~via Git in UPM][wiki-Installation-via-Git-in-UPM]
 
-- Install converters for Unity `new!`
+  - [~via official Unity <abbr title="UPM: Unity Package Manager, included in Unity since 2018.1+">UPM</abbr> package][wiki-Installation-via-official-UPM] `new!`
+
+  > *Deprecated:*
+  >
+  > - [~via <abbr title="OpenUPM: A very popular open source Unity package registry for UPM packages">OpenUPM</abbr> ![OpenUPM icon](images/openupm-icon-16.png)][wiki-Installation-via-OpenUPM]
+  > - [~via <abbr title="UPM: Unity Package Manager, included in Unity since 2018.1+">UPM</abbr>][wiki-Installation-via-UPM]  
+  > - [~via Git in UPM][wiki-Installation-via-Git-in-UPM]
+
+- Install converters for Unity
   - [~via OpenUPM ![OpenUPM icon](images/openupm-icon-16.png)][wiki-Install-Converters-via-OpenUPM]
   - [~via UPM][wiki-Install-Converters-via-UPM]  
   - [~via Git in UPM][wiki-Install-Converters-via-Git-in-UPM]
@@ -58,6 +63,7 @@
 [wiki-Installation-via-Git-in-UPM]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Installation-via-Git-in-UPM
 [wiki-Installation-via-OpenUPM]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Installation-via-OpenUPM
 [wiki-Installation-via-UPM]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Installation-via-UPM
+[wiki-Installation-via-official-UPM]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Install-official-via-UPM
 [wiki-link.xml-Embed-link.xml-in-UPM-package]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Embed-link.xml-in-UPM-package
 [wiki-link.xml-Reference]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Reference-link.xml
 [wiki-link.xml-Wildcards]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Wildcards
