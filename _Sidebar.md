@@ -6,7 +6,7 @@
 
 - Install Newtonsoft.Json
 
-  - [~via official Unity <abbr title="UPM: Unity Package Manager, included in Unity since 2018.1+">UPM</abbr> package][wiki-Installation-via-official-UPM] `new!`
+  - `new!` [~via official Unity <abbr title="UPM: Unity Package Manager, included in Unity since 2018.1+">UPM</abbr> package][wiki-Installation-via-official-UPM]
 
   > *Deprecated:*
   >

@@ -2,6 +2,27 @@
 
 ![Logo](https://github.com/jilleJr/Newtonsoft.Json-for-Unity/blob/master/Doc/icons/logo-with-unity.png)
 
+## ⚠ Deprecation warning
+
+Since late February 2022, **Unity has now published an updated version of their
+package**: [`com.unity.nuget.newtonsoft-json@3.0`](https://docs.unity3d.com/Packages/com.unity.nuget.newtonsoft-json@3.0/manual/index.html)
+
+Their package has been a fork of my package ever since,
+`com.unity.nuget.newtonsoft-json@v2.0.0-preview.1`, but it has not been intended
+for public use. But since now that has changed!
+
+v3.0 of their package is still a fork of my package, but now dedicated Unity
+employees will maintain and support it instead of me. All future versions of
+their package will from now on continue branching off from my package, while my
+package remains marked as **deprecated**.
+
+I will not add features nor publish any bug fixes. It is recommended to
+transition to Unity's package as soon as possible to ensure you get the latest
+patches.
+
+I will **not** remove my package from Cloudsmith. It will remain published until
+the end of Cloudsmith or their free open source tier.
+
 ## About this repository
 
 Json.NET is a popular high-performance JSON framework for .NET
@@ -64,6 +85,12 @@ of the official Json.NET links below:
 - [Stack Overflow 'Unity3D' tag (stackoverflow.com/questions/tagged/unity3d)](https://stackoverflow.com/questions/tagged/unity3d)
 
 ## Alternative solutions
+
+Unity has now published a **maintained fork** of my repo, and they will continue
+to maintain their own fork and keep it up-to-date. The package can be found at
+<https://docs.unity3d.com/Packages/com.unity.nuget.newtonsoft-json@3.0/manual/index.html>,
+and I've written some installation instructions here that you can refer to until
+Unity has their own installation instructions: [Install official UPM package](https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Install-official-via-UPM)
 
 Using `2017.*` or below? Here are some alternative projects that may suffice for
 your Unity project:
