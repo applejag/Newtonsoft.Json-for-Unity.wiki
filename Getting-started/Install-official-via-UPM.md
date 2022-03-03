@@ -35,18 +35,18 @@ manually by following this guide.
 ## Installing the package (via UPM window)
 
 1. Step 1: Open Package Manager (UPM) window\
-   ![step 1](../images/official-upm-1.png)
+   ![step 1](images/official-upm-1.png)
 
 2. Step 2: Click add package\
-   ![step 2](../images/official-upm-2.png)
+   ![step 2](images/official-upm-2.png)
 
 3. Step 3: Click "Add package by name"\
-   ![step 3](../images/official-upm-3.png)
+   ![step 3](images/official-upm-3.png)
 
    If you are using an older Unity version you may not have the "Add package by name" option here. In this case, instead follow the guide on installing via `manifest.json` below.
 
 4. Step 4: Enter `com.unity.nuget.newtonsoft-json` as package name, and `3.0.1` as version ([Or find latest version here](https://docs.unity3d.com/Packages/com.unity.nuget.newtonsoft-json@3.0/manual/index.html))\
-   ![step 4](../images/official-upm-4.png)
+   ![step 4](images/official-upm-4.png)
 
 5. Done!
 
