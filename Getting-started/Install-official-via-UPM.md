@@ -26,7 +26,7 @@ manually by following this guide.
 
 ## Prerequisites
 
-1. Requires Unity Editor `2018.1` or above, as UPM was first shipped with `2018.1`.
+1. Requires Unity Editor `2019.1` or above
 
 2. Uninstalling my package, `jillejr.newtonsoft.json-for-unity`, as the two packages cannot coexist.
 
