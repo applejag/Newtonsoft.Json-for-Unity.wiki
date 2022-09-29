@@ -34,13 +34,3 @@ of course up for any alterations. For example:
 
 - ✔ Alter configuration files (`.gitignore`, `.gitattributes`, `.editorconfig`,
   `*.json`, `*.yml`, etc.)
-
-## Working with branches
-
-Here at Newtonsoft.Json-for-Unity, we're using some of the concepts from the
-git-flow pattern.
-
-This guide has been moved to it's own section in the wiki:
-[Working with branches][wiki-workingwithbranches]
-
-[wiki-workingwithbranches]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Working-with-branches
