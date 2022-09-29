@@ -40,7 +40,6 @@
 
 - [How to contribute][wiki-How-to-contribute]
 - [Code style][wiki-Code-style]
-- [Working with branches][wiki-Working-with-branches]
 
 ### In-repo docs
 
@@ -70,4 +69,3 @@
 [wiki-link.xml-Property-backing-fields]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Property-backing-fields
 [wiki-Reference-Newtonsoft.Json.Utilities.AotHelper]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Reference-Newtonsoft.Json.Utilities.AotHelper
 [wiki-What-even-is-AOT]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/What-even-is-AOT
-[wiki-Working-with-branches]: https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Working-with-branches
