@@ -1,9 +1,3 @@
-
-## Table of content
-
-- [Table of content](#table-of-content)
-- [Keep the codebase 'mergable'](#keep-the-codebase-mergable)
-
 ## Keep the codebase _'mergable'_
 
 For maintainability reasons this repository needs to be "mergable" with the
