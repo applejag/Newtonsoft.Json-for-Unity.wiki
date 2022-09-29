@@ -3,7 +3,6 @@
 
 - [Table of content](#table-of-content)
 - [Keep the codebase 'mergable'](#keep-the-codebase-mergable)
-- [Working with branches](#working-with-branches)
 
 ## Keep the codebase _'mergable'_
 
